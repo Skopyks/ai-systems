@@ -1,0 +1,113 @@
+{
+  "model_id": "Qwen/Qwen3-4B-Instruct-2507",
+  "records": {
+    "fp16": {
+      "памʼять моделі, GB": 8.044955648,
+      "кількість параметрів": 4022468096,
+      "перплексія, English": 2.6736130714416504,
+      "перплексія, Українська": 2.4001708030700684,
+      "переклади": [
+        "Зустріч була перенесена на четвер, о 15 годин.",
+        "Надішліть мені звіт до кінця дня.",
+        "Бібліотека закривається у неділі та дні відпочинку.",
+        "Наша команда виправила баг, але тестування все ще не працюють.",
+        "Завтра піде дощ, тому взміть засіб.",
+        "Новий модель менший, але відповідає почти так само, як і старий.",
+        "Я бажаю забронювати стіл для двох на сім годин за сьогодні.",
+        "Ціна включає початок дня та безкоштовний Wi-Fi.",
+        "Студенти повинні подати свою лабораторну роботу до терміну.",
+        "Якщо сервер не відповідає, перезапустіть його і перевірте журнал."
+      ],
+      "генерації": [
+        "Ось приклад короткого і відповідного листа викладачеві:\n\n---\n\n**Лист викладачеві**\n\nУвага, викладаче!\n\nПрохання перенести здачу лабораторної роботи на наступний тиждень через хворобу. Здача відкладається на [указати дату, наприклад: 10 листопада 2024 року].\n\nЗ повагою,  \n[Ваше ім’я]  \n[Номер групи]  \n[Курс, наприклад: 3 курс, група 12]  \n\n---\n\nЯкщо потрібно — можу допомогти адаптувати лист під конкретний предмет або стиль",
+        "Квантизація нейромережі — це процес зменшення точності ваг між нейронами в мережі, щоб зменшити об’єм пам’яті та швидкість обчислень. Вона полягає у заміні дробових чисел (наприклад, з плаваючою комою) на цілі числа (наприклад, з кількома бітами). Це дозволяє запускати мережі на пристроях з обмеженою відповідністю, таких як мобільні телефони або IoT-апарати. Насправді, квантизація не втрачає повно",
+        "The sky appears blue because molecules in the Earth's atmosphere scatter shorter wavelengths of sunlight, like blue and violet, more effectively than longer wavelengths such as red or yellow. This scattering, known as Rayleigh scattering, is proportional to the inverse fourth power of the wavelength, so blue light (with a shorter wavelength) is scattered in all directions much more than other colors. As a result, when we look up, blue light from all directions fills our vision, making the sky appear blue.",
+        "Ось чіткий і практичний план підготовки до іспиту з програмування на 5 днів — по одному ключовому темі на день. Цей план призначений для студентів, які вивчають програмування на початковому або середньому рівні (наприклад, на мові Python, Java або C++), але може бути адаптований під будь-яку мову.\n\n---\n\n**День 1: Основні структури даних та їх використання**\n\n- Повторити: змінні, типи даних, оператори, вирази.\n- Вивчити: списки, кортежі, слов",
+        "Sure! Here's a Python function that checks whether a given string is a palindrome:\n\n```python\ndef is_palindrome(s):\n    \"\"\"\n    Check whether a string is a palindrome (reads the same forwards and backwards).\n    \n    Args:\n        s (str): The string to check.\n    \n    Returns:\n        bool: True if the string is a palindrome, False otherwise.\n    \"\"\"\n    # Remove non-alphanumeric characters and convert to lowercase\n    cleaned = ''.join(char.lower() for char in s if char.isalnum())\n    \n    # Check if the cleaned string reads the same forwards and backwards\n    return cleaned == cleaned[::-1]\n\n# Example usage:\nprint(is_palindrome(\"A man, a plan, a canal: Panama\"))  # True\nprint(is_palindrome(\"race a car\"))                     # False\nprint(is_palindrome(\"racecar\"))                       # True\n```\n\n### Explanation:\n- The function removes all non-alphanumeric characters (like spaces, punctuation) and"
+      ],
+      "tokens/s": 17.324976192347656,
+      "пік VRAM, GB": 8.635951104
+    },
+    "int8": {
+      "памʼять моделі, GB": 4.424730624,
+      "кількість параметрів": 4022468096,
+      "перплексія, English": 2.666281223297119,
+      "перплексія, Українська": 2.403676986694336,
+      "переклади": [
+        "Зустріч перенесли на четвер, о 15 годин.",
+        "Надішліть мені звіт до кінця дня.",
+        "Бібліотека закривається у неділі та дні відпочинку.",
+        "Наша команда виправила баг, але тестування все ще не працюють.",
+        "Завтра піде дощ, тому взміть з собою парасольку.",
+        "Новий модель менший, але відповідає приблизно так само, як і старий.",
+        "Я бажаю забронювати стіл для двох на сім годин за сьогодні.",
+        "Ціна включає початок дня та безкоштовний Wi-Fi.",
+        "Студенти повинні подати свою лабораторну роботу до терміну.",
+        "Якщо сервер не відповідає, перезапустіть його і перевірте журнал."
+      ],
+      "генерації": [
+        "Ось приклад короткого листа викладачеві:\n\n---\n\n**Дорогий [Ім’я викладача]!**\n\nПрохання перенести здачу лабораторної роботи на наступний тиждень через хворобу.  \nБуду дуже вдячний за розуміння та гнучкість.\n\nЗ повагою,  \n[Ваше ім’я]  \n[Номер групи]  \n[Контактна інформація, якщо потрібно]\n\n---\n\nЦей лист короткий, виразний та відповідає формату прохання. Можна адаптувати під конкретну ситуацію.",
+        "Квантизація нейромережі — це процес зменшення точності ваг між нейронами в мережі, щоб зменшити об’єм пам’яті та швидкість обчислень. Вона полягає у заміні дробових чисел (наприклад, з плаваючою крапкою) на цілі числа (наприклад, 8-бітні). Це дозволяє запускати мережі на пристроях з обмеженою відповідністю, таких як мобільні телефони або відеокарти. Насправді, квантизація не втрачає пов",
+        "The sky appears blue because molecules in the Earth's atmosphere scatter shorter wavelengths of sunlight, like blue and violet, more effectively than longer wavelengths such as red or yellow. This scattering, known as Rayleigh scattering, occurs because the size of air molecules is much smaller than the wavelength of visible light. As a result, blue light is scattered in all directions, making the sky appear blue to our eyes during the day.",
+        "Ось план підготовки до іспиту з програмування на 5 днів — по одному ключовому пункту на день. Цей план призначений для ефективної, структурованої підготовки, з урахуванням засвоєння основних понять, практики та вирішення задач.\n\n---\n\n**День 1: Основні структури даних та типи даних**\n\n- Вивчити основні типи даних (цілі, дійсні, логічні, рядки, списки, словники).\n- Познайомитися з базовими структурами даних: масиви, списки, словники, множини.\n- П",
+        "Sure! Here's a Python function that checks whether a given string is a palindrome:\n\n```python\ndef is_palindrome(s):\n    \"\"\"\n    Check whether a string is a palindrome (reads the same forwards and backwards).\n    \n    Args:\n        s (str): The string to check.\n    \n    Returns:\n        bool: True if the string is a palindrome, False otherwise.\n    \"\"\"\n    # Remove non-alphanumeric characters and convert to lowercase\n    cleaned = ''.join(char.lower() for char in s if char.isalnum())\n    \n    # Check if the cleaned string reads the same forwards and backwards\n    return cleaned == cleaned[::-1]\n\n# Example usage:\nprint(is_palindrome(\"A man, a plan, a canal: Panama\"))  # True\nprint(is_palindrome(\"race a car\"))                     # False\nprint(is_palindrome(\"racecar\"))                       # True\n```\n\n### Explanation:\n- The function removes all non-alphanumeric characters (like spaces, punctuation) and"
+      ],
+      "tokens/s": 5.58639595165051,
+      "пік VRAM, GB": 5.007259648
+    },
+    "int4": {
+      "памʼять моделі, GB": 2.733950976,
+      "кількість параметрів": 4022468096,
+      "перплексія, English": 2.80700945854187,
+      "перплексія, Українська": 2.7643837928771973,
+      "переклади": [
+        "Зустріч була перенесена на четвер, о 15 годин.",
+        "Надішліть мені звіт до кінця дня.",
+        "Бібліотека відкрита тільки з 1 по 7.",
+        "Наша команда виправила баг, але тести все ще не працюють.",
+        "Завтра буде дощ, тому взміть засіб.",
+        "Новий модель менший, але відповідає почти так само, як старий.",
+        "Я б хотів зареєструвати стіл для двох на 7 годин за сьогодні.",
+        "Ціна включає початок дня та вільний Wi-Fi.",
+        "Студенти повинні відправляти лабораторну роботу до терміну.",
+        "Якщо сервер не відповідає, перезапустіть його та перевірте логи."
+      ],
+      "генерації": [
+        "Викладачу [Ім’я та прізвище],\n\nПрохання про перенесення здачі лабораторної роботи на наступний тиждень через хворобу.\n\nЗ повагою,  \n[Ваше прізвище, ім’я, номер групи]",
+        "Квантизація нейромережі — це процес зменшення точності ваг (зв'язків між нейронами) до тих рівнів, що можна зберігати в комп'ютері з меншою відповідністю до об’ємних ресурсів. Це робиться для зменшення об’єму пам’яті та швидкості обчислень. Наприклад, ваги можуть бути зображено як цілі числа (наприклад, 8 біт) замість дробових чисел. Це зручно для використання на пристроях з обмеженими ресурс",
+        "The sky appears blue because Rayleigh scattering causes shorter blue wavelengths of sunlight to scatter more than longer wavelengths like red and yellow. This scattering occurs when sunlight passes through the Earth's atmosphere, which is filled with gas molecules. As a result, blue light is distributed throughout the sky, making it appear blue during the day.",
+        "Ось підготовка до іспиту з програмування на 5 днів — по одному ключовому пункту на день, з акцентом на засвоєння основних інших навичок, що потрібні для успішного іспиту:\n\n---\n\n**День 1: Основні структури та типи даних**  \nНавчіть себе основним типам даних (int, float, string, boolean), а також структурам (масиви, словники, структури). Вивчіть, як вони використовуються в коді (наприклад, для зберігання даних, обробки вхідних даних). Практикуйте створ",
+        "Sure! Here's a Python function that checks whether a string is a palindrome:\n\n```python\ndef is_palindrome(s):\n    \"\"\"\n    Check if a string is a palindrome (reads the same forwards and backwards).\n    \n    Args:\n        s (str): The string to check.\n    \n    Returns:\n        bool: True if the string is a palindrome, False otherwise.\n    \n    Note:\n        This function is case-insensitive and ignores non-alphanumeric characters.\n    \"\"\"\n    # Remove non-alphanumeric characters and convert to lowercase\n    cleaned = ''.join(char.lower() for char in s if char.isalnum())\n    \n    # Check if the cleaned string reads the same forwards and backwards\n    return cleaned == cleaned[::-1]\n```\n\n### Example usage:\n\n```python\nprint(is_palindrome(\"racecar\"))        # True\nprint(is_palindrome(\"A man a plan a canal Panama\"))  # True\nprint(is_palindrome(\"hello\"))         # False\nprint(is_palindrome"
+      ],
+      "tokens/s": 2.798450068512054,
+      "пік VRAM, GB": 3.316426752
+    },
+    "int2": {
+      "памʼять моделі, GB": 1.810548736,
+      "кількість параметрів": 4022468096,
+      "перплексія, English": 60091.859375,
+      "перплексія, Українська": 34451480.0,
+      "переклади": [
+        "`` takenosthawkhhhawkoft0houghth``t`\\'uleh'thhhhleggoughtightoftailedlegghhh°tbighthhtbtb \\tbtb1tbTHh1hhTH \\tbTHtbhtbhtbtbtbightomehTHTHTHTHTHTHTHhulhthhhtoHave \\",
+        "takenawns between't```````````````````h``` \\`ever \\(``````  \n` \\` \\ ` ` ` \\瘾`house `  \nh \\ \\`  \n game b earned again again again again again again again again again again again again again again followed followed followed again followed againted",
+        "`ever �house �take caught}}house0}0 taken takeneverexever°again°zeost�� eat六 everlegever千everfilledshade informightighttenightttttighttthtonob0obulobobobhtonhight-lfs\\'\\ %(ne \\ten %( \\tttt\\thouse \\} \\tenhhth \\ thtt \\tt",
+        "fil}'sand ever0'f}'h  \n'}'}''}''  \n' \n  \n by \n' \n  \n \n贰 \\ economististrict `cert}`.}`ight %{hton'`ạt棠OSTINSTIGHT一ever Taken \n理工大学火T` navt' - \\'  \n° � Stanford  �' �  �hair  Hastings",
+        "}again \\蚊} taken \neverh.  \n  \nagain  \n  \n}  \n\\\" \\  \nafi \\} Intercept Taken �IRMWARE\\x \"}ight � Taken � hatch Taken\\\"  \n  \n licked  \n \n Taken   Taken haled \nightight eat  \night Taken  %{  � Filight �wt °tight\"\\\n\"\\\n  \n` \\h oats  face \\ taken whe by \\",
+        "fil��''}\n0. between'h ’h ` between betweenfectfa Mill ever ° Shade Shade8.°8 }` ` °ie lam`° }ever \\between ° \\  \\` `°00°000β``°°``°°`°``航` ` ```` ```` \\` `",
+        "``ever``always```comeight`[\n`letic touched`ever touched` \n  \n千tb taken \\ taken takenomeeveright`h`ever`everight`` earned`everight` taken``ome`tbight`ultttb``tt \\tttttt` definitely`h` \\tttbtttt1b``` \\tt",
+        ".前所eterminefilosterone0 00 \\00 \\tt011011OFF00ever} \\houseIRS \\  \n十九hegle.othow or \\atern � mil  dent \\ \\ \n � 09  \n   �   �  �  �  � � � � � � � � � �   \\ � � shade �",
+        "he $everearned a0001100evers  \n0\\n\\nhehe0'toughtever0 \\ever \\oftickets}oughtever00 taken earnedever Lost Takenever0ever0 assistever`alwaysever0ever0000again00`00` \n0`00ever \\hob` \\0` \\ \\ taken \\ever",
+        "ever. taken againoughtbetweenhtonhhofthhbetweenhhhhhostowhosteroneighting betweenoneighteenthhosterone\\oneh between hadhh.hh. ` ` betweenhe0}00between000000000\\' � � � � �° � � � � � � � � � � � � � �"
+      ],
+      "генерації": [
+        "°°h\\ter°\\n h hsd°°ampton \\ \\\n \\\n:\nh h h h : had had had had had had again had had had had h bettb h hhtonhtonsd**leehtonhtonsdhtonhtonhtonhtonhtonhtonhton (%) nuts9 system \\ \\ rest  \\} \\} \\n \\ \\ \\ \\  \\ \\ \\ \\ h \\ \\ \\ h \\ \\ h \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\  \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ the \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\",
+        "bet bet bet or bet again \\…. ten…… bet…八\\n……… Attachment航 \\  ome\\n  in  \\° \\ \\   \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\",
+        "000000000000sbh \\0 \\ \\ \\00000000 \\ \\ \\ \\ \\ \\0 \\ again \\ again \\ \\ again \\ \\ ** in ** \\ ** ** \\ \\ ** ** \\ \\ ** ** ** \\ \\ \\ \\ ** \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ [ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ [ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\\\ \\ \\ \\ \\",
+        ". ( attended by by win in \\sd \\ \\ \\\\\\ \\  \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\\\n \\ \\ \\ \\ \\ \\ \\ \\ \\ ... \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\\\n \\ \\ \\\\n\\n \\ \\ \\\\\\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\\\n \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\\\\" \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\",
+        "\\\n \\'  \n\\' \n\\' \\ \\ \\ \\ \\\\'\\' \\ \\ \\ \\ \\\\' \\\\' \\ OFF ** \\ - [\\'0 \\'\\'\\'\\'\\'\\' \\' \\ \\ \\ \n \n  \\ \n5  \\ \\ \\\\ \\ \n \n0 \\ -  - - - - - - - - - - -  \\ \\ - - - - \\  \n\\' \\ \\\\'\\' \\\\'\\'    - - sent\\'\\'\\'\\'\\n\\'\\' \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ - - \\ -  - -  -\\'20\\' \\' - - - - - - - - - \\ \\' - -':\n - - - - - - - - - -   - - - - - - - - - - - - - - - - - - - - - -LOCK  \\ -  \\ -\\' \\ \\ \\   PRO \\ - - - - - -"
+      ],
+      "tokens/s": 2.8612991718013157,
+      "пік VRAM, GB": 2.393536512
+    }
+  }
+}

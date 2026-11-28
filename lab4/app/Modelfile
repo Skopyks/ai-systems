@@ -1,0 +1,5 @@
+FROM qwen3:4b-instruct-2507-q8_0
+PARAMETER num_ctx 4096
+PARAMETER num_predict 400
+PARAMETER temperature 0
+PARAMETER seed 21
