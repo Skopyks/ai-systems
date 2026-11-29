@@ -1,0 +1,122 @@
+[
+  {
+    "question": "Як обробити виняток через try та except?",
+    "answer": "Для обробки виняткового елемента в Python використовують конструкцію `try...except`. Цей код означає:\n\n```python\ntry:\n    # код, який може виникнути помилка\nexcept ExceptionType:\n    # код для обробки винятку\n```\n\nЗначення `ExceptionType` - це конкретна винаснена виняток, який має відповідати вашому коду.\n\nНаприклад, якщо ви хочете обробити помилку ValueError, вам потрібно вказати цю конкретну виняток:\n\n```python\ntry:\n    x = int(input(\"Please enter a number: \"))\nexcept ValueError:\n    print(\"Oops! That was no valid number. Try again...\")\n```\n\nЦей код спробує зчитати введення користувача і конвертувати його до числа. Якщо введення не може бути конвертованим до числа, виняток ValueError виникає і викликає `except` блок, де ви можете виконати свою логіку для обробки цього винятку.",
+    "sources": [
+      {
+        "doc_id": "errors",
+        "title": "8. Помилки та винятки",
+        "url": "https://docs.python.org/uk/3.14/tutorial/errors.html",
+        "text": "KeyboardInterrupt\n.\n>>>\nwhile\nTrue\n:\n...\ntry\n:\n...\nx\n=\nint\n(\ninput\n(\n\"Please enter a number: \"\n))\n...\nbreak\n...\nexcept\nValueError\n:\n...\nprint\n(\n\"Oops!  That was no valid number.  Try again...\"\n)\n...\nОператор\ntry\nпрацює наступним чином.\nСпочатку виконується пропозиція\ntry\n(вираз(и) між ключовими словами\ntry\nі\nexcept\n).\nЯкщо винятків не відбувається, пункт\nexcept\nпропускається, і виконання оператора\ntry\nзавершується.\nЯкщо під час виконання пропозиції\ntry\nвиникає виняток, решта пропозиції пропускається. Тоді, якщо його тип відповідає винятку, названому за ключовим словом\nexcept\n, виконується\nexcept\n, а потім виконання продовжується після блоку try/except.\nIf an exception occurs which does not match the exception named in the\nexcept\nclause\n, it is passed on to outer\ntry\nstatements; if no handler is\nfound, it is an\nunhandled exception\nand execution stops with an error message.\nA\ntry\nstatement may have more than one\nexcept clause\n, to specify"
+      },
+      {
+        "doc_id": "errors",
+        "title": "8. Помилки та винятки",
+        "url": "https://docs.python.org/uk/3.14/tutorial/errors.html",
+        "text": "Решта рядка надає деталі на основі типу винятку та причини його виникнення.\nПопередня частина повідомлення про помилку показує контекст, у якому сталася виняток, у формі зворотного стека. Загалом, він містить зворотне трасування стека зі списком вихідних рядків; однак він не відображатиме рядки, прочитані зі стандартного введення.\nBuilt-in Exceptions\nмістить список вбудованих винятків та їх значення.\n8.3.\nОбробка винятків\nМожна писати програми, які оброблятимуть вибрані винятки. Подивіться на наступний приклад, який запитує у користувача введення, доки не буде введено дійсне ціле число, але дозволяє користувачеві перервати програму (за допомогою\nControl\n-\nC\nабо іншого, що підтримується операційною системою); зауважте, що створене користувачем переривання сигналізується за допомогою виклику винятку\nKeyboardInterrupt\n.\n>>>\nwhile\nTrue\n:\n...\ntry\n:\n...\nx\n=\nint\n(\ninput\n(\n\"Please enter a number: \"\n))\n...\nbreak\n...\nexcept\nValueError\n:\n...\nprint\n("
+      },
+      {
+        "doc_id": "errors",
+        "title": "8. Помилки та винятки",
+        "url": "https://docs.python.org/uk/3.14/tutorial/errors.html",
+        "text": "Якщо виняток виникає під час виконання пропозиції\ntry\n, виняток може бути оброблено за допомогою пропозиції\nexcept\n. Якщо виняток не обробляється пропозицією\nexcept\n, виняток виникає повторно після того, як пропозиція\nfinally\nбуде виконана.\nВиняток може статися під час виконання пропозиції\nexcept\nабо\nelse\n. Знову ж таки, виняток повторно викликається після виконання пункту\nfinally\n.\nIf the\nfinally\nclause executes a\nbreak\n,\ncontinue\nor\nreturn\nstatement, exceptions are not\nre-raised. This can be confusing and is therefore discouraged. From\nversion 3.14 the compiler emits a\nSyntaxWarning\nfor it\n(see\nPEP 765\n).\nЯкщо оператор\ntry\nдосягає оператора\nbreak\n,\ncontinue\nабо\nreturn\n, пункт\nfinally\nбуде виконано безпосередньо перед\nbreak\n,\ncontinue\nабо\nreturn\nвиконання оператора.\nIf a\nfinally\nclause includes a\nreturn\nstatement, the returned value will be the one from the\nfinally\nclause’s\nreturn\nstatement, not the\nvalue from the\ntry\nclause’s\nreturn"
+      }
+    ]
+  },
+  {
+    "question": "Для чого потрібен блок finally?",
+    "answer": "Блок `finally` используется для выполнения определенных действий, даже если возникает исключение. Это может быть необходимым для освобождения ресурсов или для выполнения дополнительных действий после завершения выполнения блока try-except. Например, вы можете использовать блок finally для закрытия файла или для вызова функции для очистки системы после завершения программы.",
+    "sources": [
+      {
+        "doc_id": "errors",
+        "title": "8. Помилки та винятки",
+        "url": "https://docs.python.org/uk/3.14/tutorial/errors.html",
+        "text": "executing finally clause\n>>>\ndivide\n(\n\"2\"\n,\n\"1\"\n)\nexecuting finally clause\nTraceback (most recent call last):\nFile\n\"<stdin>\"\n, line\n1\n, in\n<module>\ndivide\n(\n\"2\"\n,\n\"1\"\n)\n~~~~~~^^^^^^^^^^\nFile\n\"<stdin>\"\n, line\n3\n, in\ndivide\nresult\n=\nx\n/\ny\n~~^~~\nTypeError\n:\nunsupported operand type(s) for /: 'str' and 'str'\nЯк бачите, пункт\nfinally\nвиконується в будь-якій події. Помилка\nTypeError\n, викликана розділенням двох рядків, не обробляється пропозицією\nexcept\nі тому повторно виникає після виконання пропозиції\nfinally\n.\nУ додатках реального світу пункт\nfinally\nкорисний для звільнення зовнішніх ресурсів (таких як файли або мережеві підключення), незалежно від того, чи було використання ресурсу успішним.\n8.8.\nПопередньо визначені дії з очищення"
+      },
+      {
+        "doc_id": "errors",
+        "title": "8. Помилки та винятки",
+        "url": "https://docs.python.org/uk/3.14/tutorial/errors.html",
+        "text": "finally\nкорисний для звільнення зовнішніх ресурсів (таких як файли або мережеві підключення), незалежно від того, чи було використання ресурсу успішним.\n8.8.\nПопередньо визначені дії з очищення\nДеякі об’єкти визначають стандартні дії з очищення, які необхідно виконати, коли об’єкт більше не потрібний, незалежно від того, чи була операція з використанням об’єкта успішною чи невдалою. Подивіться на наступний приклад, який намагається відкрити файл і вивести його вміст на екран.\nfor\nline\nin\nopen\n(\n\"myfile.txt\"\n):\nprint\n(\nline\n,\nend\n=\n\"\"\n)\nПроблема з цим кодом полягає в тому, що він залишає файл відкритим протягом невизначеного періоду часу після завершення виконання цієї частини коду. Це не проблема для простих сценаріїв, але може бути проблемою для великих програм. Оператор\nwith\nдозволяє використовувати такі об’єкти, як файли, таким чином, щоб вони завжди були своєчасно та правильно очищені.\nwith\nopen\n(\n\"myfile.txt\"\n)\nas\nf\n:\nfor\nline\nin\nf\n:\nprint\n(\nline\n,\nend\n=\n\"\"\n)"
+      },
+      {
+        "doc_id": "errors",
+        "title": "8. Помилки та винятки",
+        "url": "https://docs.python.org/uk/3.14/tutorial/errors.html",
+        "text": "Many standard modules define their own exceptions to report errors that may\noccur in functions they define.\n8.7.\nВизначення дій з очищення\nІнструкція\ntry\nмає інше необов’язкове положення, призначене для визначення дій очищення, які необхідно виконувати за будь-яких обставин. Наприклад:\n>>>\ntry\n:\n...\nraise\nKeyboardInterrupt\n...\nfinally\n:\n...\nprint\n(\n'Goodbye, world!'\n)\n...\nGoodbye, world!\nTraceback (most recent call last):\nFile\n\"<stdin>\"\n, line\n2\n, in\n<module>\nraise\nKeyboardInterrupt\nKeyboardInterrupt\nЯкщо присутня пропозиція\nfinally\n, пропозиція\nfinally\nвиконуватиметься як останнє завдання перед завершенням інструкції\ntry\n. Речення\nfinally\nвиконується незалежно від того, створює виняток оператор\ntry\nчи ні. У наступних пунктах розглядаються більш складні випадки, коли виникає виняток:\nЯкщо виняток виникає під час виконання пропозиції\ntry\n, виняток може бути оброблено за допомогою пропозиції\nexcept\n. Якщо виняток не обробляється пропозицією\nexcept"
+      }
+    ]
+  },
+  {
+    "question": "Як прочитати вміст файлу?",
+    "answer": "Читається вміст файлу методом `f.read()` або `f.readline()`. Метод `f.read(size)` читає певну кількість даних, а `f.readline()` читає один рядок з файлу.",
+    "sources": [
+      {
+        "doc_id": "inputoutput",
+        "title": "7. Вхід і вихід",
+        "url": "https://docs.python.org/uk/3.14/tutorial/inputoutput.html",
+        "text": ">>>\nf\n.\nclose\n()\n>>>\nf\n.\nread\n()\nTraceback (most recent call last):\nFile\n\"<stdin>\"\n, line\n1\n, in\n<module>\nValueError\n:\nI/O operation on closed file.\n7.2.1.\nМетоди файлових об’єктів\nУ решті прикладів у цьому розділі буде припущено, що файловий об’єкт під назвою\nf\nуже створено.\nЩоб прочитати вміст файлу, викличте\nf.read(size)\n, який зчитує певну кількість даних і повертає їх як рядок (у текстовому режимі) або об’єкт байтів (у двійковому режимі).\nрозмір\nє необов’язковим числовим аргументом. Якщо\nsize\nпропущений або негативний, весь вміст файлу буде прочитано та повернено; це ваша проблема, якщо розмір файлу вдвічі перевищує пам’ять вашої машини. В іншому випадку зчитуються та повертаються щонайбільше\nsize\nсимволів (у текстовому режимі) або\nsize\nбайтів (у двійковому режимі). Якщо досягнуто кінця файлу, f.read() поверне порожній рядок (\n''\n).\n>>>\nf\n.\nread\n()\n'This is the entire file.\\n'\n>>>\nf\n.\nread\n()\n''\nf.readline()\nчитає один рядок із файлу; символ нового рядка (\n\\n"
+      },
+      {
+        "doc_id": "inputoutput",
+        "title": "7. Вхід і вихід",
+        "url": "https://docs.python.org/uk/3.14/tutorial/inputoutput.html",
+        "text": "''\n).\n>>>\nf\n.\nread\n()\n'This is the entire file.\\n'\n>>>\nf\n.\nread\n()\n''\nf.readline()\nчитає один рядок із файлу; символ нового рядка (\n\\n\n) залишається в кінці рядка та пропускається лише в останньому рядку файлу, якщо файл не закінчується символом нового рядка. Це робить значення, що повертається, однозначним; якщо\nf.readline()\nповертає порожній рядок, це означає, що кінець файлу досягнуто, тоді як порожній рядок представлений\n'\\n'\n, рядок, що містить лише один новий рядок.\n>>>\nf\n.\nreadline\n()\n'This is the first line of the file.\\n'\n>>>\nf\n.\nreadline\n()\n'Second line of the file\\n'\n>>>\nf\n.\nreadline\n()\n''\nЩоб прочитати рядки з файлу, ви можете виконати цикл по об’єкту файлу. Це ефективне використання пам’яті, швидке та веде до простого коду:\n>>>\nfor\nline\nin\nf\n:\n...\nprint\n(\nline\n,\nend\n=\n''\n)\n...\nThis is the first line of the file.\nSecond line of the file\nЯкщо ви хочете прочитати всі рядки файлу у списку, ви також можете скористатися\nlist(f)\nабо\nf.readlines()\n.\nf.write(string)\nзаписує вміст"
+      },
+      {
+        "doc_id": "inputoutput",
+        "title": "7. Вхід і вихід",
+        "url": "https://docs.python.org/uk/3.14/tutorial/inputoutput.html",
+        "text": "This is the first line of the file.\nSecond line of the file\nЯкщо ви хочете прочитати всі рядки файлу у списку, ви також можете скористатися\nlist(f)\nабо\nf.readlines()\n.\nf.write(string)\nзаписує вміст\nstring\nу файл, повертаючи кількість записаних символів.\n>>>\nf\n.\nwrite\n(\n'This is a test\n\\n\n'\n)\n15\nІнші типи об’єктів потрібно перетворити — або на рядок (у текстовому режимі), або на об’єкт bytes (у двійковому режимі) — перед їх записом:\n>>>\nvalue\n=\n(\n'the answer'\n,\n42\n)\n>>>\ns\n=\nstr\n(\nvalue\n)\n# convert the tuple to string\n>>>\nf\n.\nwrite\n(\ns\n)\n18\nf.tell()\nповертає ціле число, що вказує поточну позицію файлового об’єкта у файлі, представлену як кількість байтів від початку файлу в двійковому режимі та непрозоре число в текстовому режимі.\nЩоб змінити позицію об’єкта файлу, використовуйте\nf.seek(offset,\nwherece)\n. Положення обчислюється шляхом додавання\nзміщення\nдо опорної точки; опорна точка вибирається аргументом\nwhence\n. Значення\nwhence"
+      }
+    ]
+  },
+  {
+    "question": "Як створити словник у Python?",
+    "answer": "Щоб створити словник у Python, використовуйте ключ-значення формату {ключ: значення}. Проте, це не саме словник, але набір пар ключ-значення.\n\nНаприклад:\n\n```python\nmy_dict = {\n    \"key1\": \"value1\",\n    \"key2\": \"value2\",\n    \"key3\": \"value3\"\n}\n```\n\nЗначення можуть бути будь-якими типами даних, включаючи списки, кортежі, інші словники та т.д.",
+    "sources": [
+      {
+        "doc_id": "introduction",
+        "title": "3. Неформальний вступ до Python",
+        "url": "https://docs.python.org/uk/3.14/tutorial/introduction.html",
+        "text": "Якщо вам потрібен інший рядок, вам слід створити новий:\n>>>\n'J'\n+\nword\n[\n1\n:]\n'Jython'\n>>>\nword\n[:\n2\n]\n+\n'py'\n'Pypy'\nВбудована функція\nlen()\nповертає довжину рядка:\n>>>\ns\n=\n'supercalifragilisticexpialidocious'\n>>>\nlen\n(\ns\n)\n34\nДивись також\nText Sequence Type — str\nРядки є прикладами\nтипів послідовностей\nі підтримують загальні операції, які підтримують такі типи.\nString Methods\nРядки підтримують велику кількість методів для основних перетворень і пошуку.\nf-strings\nРядкові літерали, які мають вбудовані вирази.\nFormat string syntax\nІнформація про форматування рядка за допомогою\nstr.format()\n.\nprintf-style String Formatting\nСтарі операції форматування, що викликані, коли рядки є лівим операндом оператора\n%\n, описані більш детально тут.\n3.1.3.\nсписки\nPython знає кілька\nскладених\nтипів даних, які використовуються для групування інших значень. Найбільш універсальним є\nсписок"
+      },
+      {
+        "doc_id": "inputoutput",
+        "title": "7. Вхід і вихід",
+        "url": "https://docs.python.org/uk/3.14/tutorial/inputoutput.html",
+        "text": "=\nrepr\n(\nhello\n)\n>>>\nprint\n(\nhellos\n)\n'hello, world\\n'\n>>>\n# The argument to repr() may be any Python object:\n>>>\nrepr\n((\nx\n,\ny\n,\n(\n'spam'\n,\n'eggs'\n)))\n\"(32.5, 40000, ('spam', 'eggs'))\"\nThe\nstring\nmodule contains support for a simple templating approach\nbased upon regular expressions, via\nstring.Template\n.\nThis offers yet another way to substitute values into strings,\nusing placeholders like\n$x\nand replacing them with values from a dictionary.\nThis syntax is easy to use, although it offers much less control for formatting.\n7.1.1.\nВідформатовані рядкові літерали\nФорматовані рядкові літерали\n(які також скорочено називаються f-рядками) дозволяють включити значення виразів Python у рядок, додавши до рядка префікс\nf\nабо\nF\nі записавши вирази як\n{expression}\n.\nЗа виразом може слідувати необов’язковий специфікатор формату. Це дозволяє краще контролювати форматування значення. У наступному прикладі число pi округлюється до трьох знаків після коми:\n>>>\nimport\nmath\n>>>\nprint\n(\nf"
+      },
+      {
+        "doc_id": "introduction",
+        "title": "3. Неформальний вступ до Python",
+        "url": "https://docs.python.org/uk/3.14/tutorial/introduction.html",
+        "text": "-h                        Display this usage message\n-H hostname               Hostname to connect to\n>>>\nРядки можна об’єднати (склеїти) за допомогою оператора\n+\nі повторити за допомогою\n*\n:\n>>>\n# 3 times 'un', followed by 'ium'\n>>>\n3\n*\n'un'\n+\n'ium'\n'unununium'\nДва або більше\nрядкових літералів\n(тобто ті, що взяті в лапки) поруч один з одним автоматично об’єднуються.\n>>>\n'Py'\n'thon'\n'Python'\nЦя функція особливо корисна, коли ви хочете розірвати довгі рядки:\n>>>\ntext\n=\n(\n'Put several strings within parentheses '\n...\n'to have them joined together.'\n)\n>>>\ntext\n'Put several strings within parentheses to have them joined together.'\nЦе працює лише з двома літералами, але не зі змінними чи виразами:\n>>>\nprefix\n=\n'Py'\n>>>\nprefix\n'thon'\n# can't concatenate a variable and a string literal\nFile\n\"<stdin>\"\n, line\n1\nprefix\n'thon'\n^^^^^^\nSyntaxError\n:\ninvalid syntax\n>>>\n(\n'un'\n*\n3\n)\n'ium'\nFile\n\"<stdin>\"\n, line\n1\n(\n'un'\n*\n3\n)\n'ium'\n^^^^^\nSyntaxError\n:\ninvalid syntax"
+      }
+    ]
+  },
+  {
+    "question": "Яка вартість проїзного квитка в Берліні?",
+    "answer": "У даному контексті немає достатньої інформації для знаходження конкретної вартості проїзного квитка в Берліні. Працюйте з інформацією з початку, яка ви можете знайти через Google или другі ресурси.",
+    "sources": [
+      {
+        "doc_id": "introduction",
+        "title": "3. Неформальний вступ до Python",
+        "url": "https://docs.python.org/uk/3.14/tutorial/introduction.html",
+        "text": "<\n(less than),\n>\n(більше),\n==\n(дорівнює),\n<=\n(less than or equal to),\n>\n=\n(більше або дорівнює to) і\n!=\n(не дорівнює).\nТіло\nциклу має\nвідступ\n: відступ — це спосіб групування операторів у Python. У інтерактивному запиті ви повинні ввести табуляцію або пробіл для кожного рядка з відступом. На практиці ви підготуєте складніші введення для Python за допомогою текстового редактора; усі пристойні текстові редактори мають функцію автоматичного відступу. Коли складений оператор вводиться в інтерактивному режимі, після нього має йти порожній рядок, щоб вказати завершення (оскільки аналізатор не може вгадати, коли ви ввели останній рядок). Зауважте, що кожен рядок у базовому блоці має мати однаковий відступ.\nThe\nprint()\nfunction writes the value of the argument(s) it is given.\nIt differs from just writing the expression you want to write (as we did\nearlier in the calculator examples) in the way it handles multiple arguments,"
+      },
+      {
+        "doc_id": "controlflow",
+        "title": "4. Більше інструментів керування потоком",
+        "url": "https://docs.python.org/uk/3.14/tutorial/controlflow.html",
+        "text": "для функцій і методів. Завжди використовуйте\nself\nяк назву для першого аргументу методу (перегляньте\nПерший погляд на заняття\nдля отримання додаткової інформації про класи та методи).\nНе використовуйте химерні кодування, якщо ваш код призначений для використання в міжнародних середовищах. За замовчуванням Python, UTF-8 або навіть звичайний ASCII найкраще працюють у будь-якому випадку.\nТак само не використовуйте в ідентифікаторах символи, відмінні від ASCII, якщо є лише найменший шанс, що люди, які розмовляють іншою мовою, прочитають або збережуть код.\nВиноски\n[\n1\n]\nНасправді\nвиклик за посиланням на об’єкт\nбув би кращим описом, оскільки якщо передано змінний об’єкт, абонент побачить будь-які зміни, внесені до нього викликаним (елементи, вставлені в список)."
+      },
+      {
+        "doc_id": "controlflow",
+        "title": "4. Більше інструментів керування потоком",
+        "url": "https://docs.python.org/uk/3.14/tutorial/controlflow.html",
+        "text": "sketch : Cheese Shop Sketch\nЗауважте, що порядок друку ключових аргументів гарантовано збігається з порядком, у якому вони були надані під час виклику функції.\n4.9.3.\nСпеціальні параметри\nЗа замовчуванням аргументи можуть передаватися функції Python за позицією або явно за ключовим словом. Для зручності читання та продуктивності має сенс обмежити спосіб передачі аргументів, щоб розробнику потрібно було дивитися лише на визначення функції, щоб визначити, чи передаються елементи за позицією, за позицією чи ключовим словом або за ключовим словом.\nВизначення функції може виглядати так:\ndef f(pos1, pos2, /, pos_or_kwd, *, kwd1, kwd2):\n      -----------    ----------     ----------\n        |             |                  |\n        |        Positional or keyword   |\n        |                                - Keyword only\n         -- Positional only\nде\n/\nі\n*"
+      }
+    ]
+  }
+]

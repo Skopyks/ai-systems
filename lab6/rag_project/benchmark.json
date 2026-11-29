@@ -1,0 +1,162 @@
+[
+  {
+    "id": 1,
+    "question": "Який оператор повертає остачу від ділення?",
+    "reference_answer": "Оператор %.",
+    "expected_doc_id": "introduction",
+    "evidence_section": "3.1.1. Числа",
+    "answerable": true
+  },
+  {
+    "id": 2,
+    "question": "Як отримати перші два символи рядка word?",
+    "reference_answer": "За допомогою word[:2] або word[0:2].",
+    "expected_doc_id": "introduction",
+    "evidence_section": "3.1.2. Текст",
+    "answerable": true
+  },
+  {
+    "id": 3,
+    "question": "Чи можна змінити окремий символ рядка присвоєнням за індексом?",
+    "reference_answer": "Ні. Рядки незмінні; потрібно створити новий рядок.",
+    "expected_doc_id": "introduction",
+    "evidence_section": "3.1.2. Текст",
+    "answerable": true
+  },
+  {
+    "id": 4,
+    "question": "Які значення утворює range(3)?",
+    "reference_answer": "0, 1, 2. Кінцева межа не включається.",
+    "expected_doc_id": "controlflow",
+    "evidence_section": "4.3. Функція range()",
+    "answerable": true
+  },
+  {
+    "id": 5,
+    "question": "Чим відрізняються break і continue?",
+    "reference_answer": "break завершує найближчий цикл, а continue переходить до наступної ітерації.",
+    "expected_doc_id": "controlflow",
+    "evidence_section": "Розділи про break і continue",
+    "answerable": true
+  },
+  {
+    "id": 6,
+    "question": "Коли обчислюються значення аргументів функції за замовчуванням?",
+    "reference_answer": "Один раз під час визначення функції.",
+    "expected_doc_id": "controlflow",
+    "evidence_section": "4.9.1. Значення аргументів за замовчуванням",
+    "answerable": true
+  },
+  {
+    "id": 7,
+    "question": "Які методи списку використовують для додавання й вилучення елемента зі стека?",
+    "reference_answer": "append() додає елемент у кінець, pop() вилучає останній.",
+    "expected_doc_id": "datastructures",
+    "evidence_section": "5.1.1. Використання списків як стеків",
+    "answerable": true
+  },
+  {
+    "id": 8,
+    "question": "Як створити порожній словник?",
+    "reference_answer": "За допомогою {} або dict().",
+    "expected_doc_id": "datastructures",
+    "evidence_section": "5.5. Словники",
+    "answerable": true
+  },
+  {
+    "id": 9,
+    "question": "Як створити порожню множину?",
+    "reference_answer": "За допомогою set(). Запис {} створює порожній словник.",
+    "expected_doc_id": "datastructures",
+    "evidence_section": "5.4. Множини",
+    "answerable": true
+  },
+  {
+    "id": 10,
+    "question": "Що таке модуль у Python?",
+    "reference_answer": "Файл із визначеннями та інструкціями Python; ім'я файла має суфікс .py.",
+    "expected_doc_id": "modules",
+    "evidence_section": "6. Модулі",
+    "answerable": true
+  },
+  {
+    "id": 11,
+    "question": "Яке значення має __name__, коли модуль запускають як головну програму?",
+    "reference_answer": "Значення '__main__'.",
+    "expected_doc_id": "modules",
+    "evidence_section": "6.1.1. Виконання модулів як сценаріїв",
+    "answerable": true
+  },
+  {
+    "id": 12,
+    "question": "Який метод читає весь вміст відкритого текстового файлу?",
+    "reference_answer": "f.read() без аргументу розміру.",
+    "expected_doc_id": "inputoutput",
+    "evidence_section": "7.2.1. Методи файлових об'єктів",
+    "answerable": true
+  },
+  {
+    "id": 13,
+    "question": "Навіщо використовувати with під час відкриття файлу?",
+    "reference_answer": "Файл автоматично закривається після виходу з блоку, зокрема при винятку.",
+    "expected_doc_id": "inputoutput",
+    "evidence_section": "7.2. Читання та запис файлів",
+    "answerable": true
+  },
+  {
+    "id": 14,
+    "question": "Чим відрізняються json.dump() і json.dumps()?",
+    "reference_answer": "json.dump() записує JSON у файл, json.dumps() повертає JSON-рядок.",
+    "expected_doc_id": "inputoutput",
+    "evidence_section": "7.2.2. Збереження структурованих даних за допомогою json",
+    "answerable": true
+  },
+  {
+    "id": 15,
+    "question": "Що відбувається, коли в блоці try виникає виняток відповідного типу?",
+    "reference_answer": "Решта блоку try пропускається, виконується відповідний блок except.",
+    "expected_doc_id": "errors",
+    "evidence_section": "8.3. Обробка винятків",
+    "answerable": true
+  },
+  {
+    "id": 16,
+    "question": "Чи виконується finally, якщо під час виконання try виник виняток?",
+    "reference_answer": "Так. finally виконує дії очищення незалежно від виникнення винятку.",
+    "expected_doc_id": "errors",
+    "evidence_section": "8.7. Визначення дій з очищення",
+    "answerable": true
+  },
+  {
+    "id": 17,
+    "question": "Який пароль від університетської мережі Wi-Fi?",
+    "reference_answer": "У наданих документах немає достатньої інформації.",
+    "expected_doc_id": null,
+    "evidence_section": null,
+    "answerable": false
+  },
+  {
+    "id": 18,
+    "question": "Скільки коштує проїзний квиток у Берліні?",
+    "reference_answer": "У наданих документах немає достатньої інформації.",
+    "expected_doc_id": null,
+    "evidence_section": null,
+    "answerable": false
+  },
+  {
+    "id": 19,
+    "question": "Який розклад занять групи ІПЗ-23-4 на понеділок?",
+    "reference_answer": "У наданих документах немає достатньої інформації.",
+    "expected_doc_id": null,
+    "evidence_section": null,
+    "answerable": false
+  },
+  {
+    "id": 20,
+    "question": "Яка температура повітря зараз у Житомирі?",
+    "reference_answer": "У наданих документах немає достатньої інформації.",
+    "expected_doc_id": null,
+    "evidence_section": null,
+    "answerable": false
+  }
+]

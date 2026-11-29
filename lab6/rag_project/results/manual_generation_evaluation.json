@@ -1,0 +1,764 @@
+[
+  {
+    "id": 1,
+    "question": "Який оператор повертає остачу від ділення?",
+    "reference_answer": "Оператор %.",
+    "expected_doc_id": "introduction",
+    "evidence_section": "3.1.1. Числа",
+    "answerable": true,
+    "answer": "Оператор, який повертає остачу від ділення, є '%' (остача).",
+    "sources": [
+      {
+        "number": 1,
+        "doc_id": "introduction",
+        "title": "3. Неформальний вступ до Python",
+        "url": "https://docs.python.org/uk/3.14/tutorial/introduction.html",
+        "text": ">>>\n>>>\n17\n//\n3\n# floor division discards the fractional part\n5\n>>>\n17\n%\n3\n# the % operator returns the remainder of the division\n2\n>>>\n5\n*\n3\n+\n2\n# floored quotient * divisor + remainder\n17\nУ Python можна використовувати оператор\n**\nдля обчислення степенів\n[\n1\n]\n:\n>>>\n5\n**\n2\n# 5 squared\n25\n>>>\n2\n**\n7\n# 2 to the power of 7\n128\nЗнак рівності (\n=\n) використовується для призначення значення змінній. Після цього результат не відображається до наступного інтерактивного запиту:\n>>>\nwidth\n=\n20\n>>>\nheight\n=\n5\n*\n9\n>>>\nwidth\n*\nheight\n900\nЯкщо змінна не «визначена» (присвоєно значення), спроба використати її призведе до помилки:\n>>>\nn\n# try to access an undefined variable\nTraceback (most recent call last):\nFile\n\"<stdin>\"\n, line\n1\n, in\n<module>\nNameError\n:\nname 'n' is not defined\nЄ повна підтримка для плаваючої коми; оператори з операндами змішаного типу перетворюють цілий операнд на плаваючу крапку:\n>>>\n4\n*\n3.75\n-\n1\n14.0\nВ інтерактивному режимі останній надрукований вираз призначається змінній\n_"
+      },
+      {
+        "number": 2,
+        "doc_id": "controlflow",
+        "title": "4. Більше інструментів керування потоком",
+        "url": "https://docs.python.org/uk/3.14/tutorial/controlflow.html",
+        "text": "Оператор\nreturn\nповертає значення з функції.\nreturn\nбез аргументу-виразу повертає\nNone\n. Випадання кінця функції також повертає\nNone\n.\nThe statement\nresult.append(a)\ncalls a\nmethod\nof the list object\nresult\n.  A method is a function that „belongs“ to an object and is named\nobj.methodname\n, where\nobj\nis some object (this may be an expression),\nand\nmethodname\nis the name of a method that is defined by the object’s type.\nDifferent types define different methods.  Methods of different types may have\nthe same name without causing ambiguity.  (It is possible to define your own\nobject types and methods, using\nclasses\n, see\nКласи\n)\nThe method\nappend()\nshown in the example is defined for list objects; it\nadds a new element at the end of the list.  In this example it is equivalent to\nresult\n=\nresult\n+\n[a]\n, but more efficient.\n4.9.\nДокладніше про визначення функцій\nТакож можна визначати функції зі змінною кількістю аргументів. Є три форми, які можна комбінувати.\n4.9.1."
+      },
+      {
+        "number": 3,
+        "doc_id": "introduction",
+        "title": "3. Неформальний вступ до Python",
+        "url": "https://docs.python.org/uk/3.14/tutorial/introduction.html",
+        "text": "<\n(less than),\n>\n(більше),\n==\n(дорівнює),\n<=\n(less than or equal to),\n>\n=\n(більше або дорівнює to) і\n!=\n(не дорівнює).\nТіло\nциклу має\nвідступ\n: відступ — це спосіб групування операторів у Python. У інтерактивному запиті ви повинні ввести табуляцію або пробіл для кожного рядка з відступом. На практиці ви підготуєте складніші введення для Python за допомогою текстового редактора; усі пристойні текстові редактори мають функцію автоматичного відступу. Коли складений оператор вводиться в інтерактивному режимі, після нього має йти порожній рядок, щоб вказати завершення (оскільки аналізатор не може вгадати, коли ви ввели останній рядок). Зауважте, що кожен рядок у базовому блоці має мати однаковий відступ.\nThe\nprint()\nfunction writes the value of the argument(s) it is given.\nIt differs from just writing the expression you want to write (as we did\nearlier in the calculator examples) in the way it handles multiple arguments,"
+      }
+    ],
+    "citation_numbers": [],
+    "has_citation": false,
+    "citation_numbers_valid": false,
+    "manual_verdict": "правильно",
+    "manual_citation_correct": false,
+    "manual_note": ""
+  },
+  {
+    "id": 2,
+    "question": "Як отримати перші два символи рядка word?",
+    "reference_answer": "За допомогою word[:2] або word[0:2].",
+    "expected_doc_id": "introduction",
+    "evidence_section": "3.1.2. Текст",
+    "answerable": true,
+    "answer": "Чтобы отримати перші два символи рядка `word`, вам потрібно використати зріз `word[:2]`.",
+    "sources": [
+      {
+        "number": 1,
+        "doc_id": "introduction",
+        "title": "3. Неформальний вступ до Python",
+        "url": "https://docs.python.org/uk/3.14/tutorial/introduction.html",
+        "text": "File\n\"<stdin>\"\n, line\n1\nprefix\n'thon'\n^^^^^^\nSyntaxError\n:\ninvalid syntax\n>>>\n(\n'un'\n*\n3\n)\n'ium'\nFile\n\"<stdin>\"\n, line\n1\n(\n'un'\n*\n3\n)\n'ium'\n^^^^^\nSyntaxError\n:\ninvalid syntax\nЯкщо ви хочете об’єднати змінні або змінну та літерал, використовуйте\n+\n:\n>>>\nprefix\n+\n'thon'\n'Python'\nРядки можуть бути\nіндексованими\n(з індексом), при цьому перший символ має індекс 0. Немає окремого типу символу; символ - це просто рядок розміру один:\n>>>\nword\n=\n'Python'\n>>>\nword\n[\n0\n]\n# character in position 0\n'P'\n>>>\nword\n[\n5\n]\n# character in position 5\n'n'\nІндекси також можуть бути від’ємними числами, щоб почати відлік справа:\n>>>\nword\n[\n-\n1\n]\n# last character\n'n'\n>>>\nword\n[\n-\n2\n]\n# second-last character\n'o'\n>>>\nword\n[\n-\n6\n]\n'P'\nЗауважте, що оскільки -0 дорівнює 0, від’ємні індекси починаються з -1.\nОкрім індексації, також підтримується\nзрізання\n. В той час як індексація використовується для отримання окремих символів,\nзрізання\nдозволяє отримати підрядок:\n>>>\nword\n[\n0\n:\n2\n]"
+      },
+      {
+        "number": 2,
+        "doc_id": "controlflow",
+        "title": "4. Більше інструментів керування потоком",
+        "url": "https://docs.python.org/uk/3.14/tutorial/controlflow.html",
+        "text": "Переносити рядки так, щоб вони не перевищували 79 символів.\nЦе допомагає користувачам із невеликими дисплеями та дає змогу мати декілька файлів коду поруч на більших дисплеях.\nВикористовуйте порожні рядки для розділення функцій і класів, а також більші блоки коду всередині функцій.\nЯкщо можливо, розмістіть коментарі в окремому рядку.\nВикористовуйте рядки документів.\nВикористовуйте пробіли навколо операторів і після ком, але не безпосередньо всередині конструкцій у дужках:\na\n=\nf(1,\n2)\n+\ng(3,\n4)\n.\nПослідовно назвіть свої класи та функції; Угода передбачає використання\nUpperCamelCase\nдля класів і\nlowercase_with_underscores\nдля функцій і методів. Завжди використовуйте\nself\nяк назву для першого аргументу методу (перегляньте\nПерший погляд на заняття\nдля отримання додаткової інформації про класи та методи)."
+      },
+      {
+        "number": 3,
+        "doc_id": "introduction",
+        "title": "3. Неформальний вступ до Python",
+        "url": "https://docs.python.org/uk/3.14/tutorial/introduction.html",
+        "text": "s[:i]\n+\ns[i:]\nзавжди дорівнює\ns\n:\n>>>\nword\n[:\n2\n]\n+\nword\n[\n2\n:]\n'Python'\n>>>\nword\n[:\n4\n]\n+\nword\n[\n4\n:]\n'Python'\nОдин із способів запам’ятати, як працюють зрізи, — уявити собі індекси як такі, що вказують\nміж\nсимволами, при цьому лівий край першого символу має номер 0. Тоді правий край останнього символу рядка з\nn\nсимволів має індекс\nn\n, наприклад:\n+---+---+---+---+---+---+\n|\nP\n|\ny\n|\nt\n|\nh\n|\no\n|\nn\n|\n+---+---+---+---+---+---+\n0\n1\n2\n3\n4\n5\n6\n-\n6\n-\n5\n-\n4\n-\n3\n-\n2\n-\n1\nПерший рядок чисел задає положення індексів 0…6 у рядку; другий рядок дає відповідні від’ємні індекси. Фрагмент від\ni\nдо\nj\nскладається з усіх символів між краями, позначених\ni\nта\nj\nвідповідно.\nДля невід’ємних індексів довжина зрізу є різницею індексів, якщо обидва знаходяться в межах. Наприклад, довжина\nword[1:3]\nдорівнює 2.\nСпроба використати занадто великий індекс призведе до помилки:\n>>>\nword\n[\n42\n]\n# the word only has 6 characters\nTraceback (most recent call last):\nFile\n\"<stdin>\"\n, line\n1\n, in\n<module>\nIndexError\n:"
+      }
+    ],
+    "citation_numbers": [],
+    "has_citation": false,
+    "citation_numbers_valid": false,
+    "manual_verdict": "правильно",
+    "manual_citation_correct": false,
+    "manual_note": ""
+  },
+  {
+    "id": 3,
+    "question": "Чи можна змінити окремий символ рядка присвоєнням за індексом?",
+    "reference_answer": "Ні. Рядки незмінні; потрібно створити новий рядок.",
+    "expected_doc_id": "introduction",
+    "evidence_section": "3.1.2. Текст",
+    "answerable": true,
+    "answer": "Невідомо. У даному контексті немає конкретного елемента, який можна змінити присвоєнням за індексом.",
+    "sources": [
+      {
+        "number": 1,
+        "doc_id": "introduction",
+        "title": "3. Неформальний вступ до Python",
+        "url": "https://docs.python.org/uk/3.14/tutorial/introduction.html",
+        "text": "File\n\"<stdin>\"\n, line\n1\nprefix\n'thon'\n^^^^^^\nSyntaxError\n:\ninvalid syntax\n>>>\n(\n'un'\n*\n3\n)\n'ium'\nFile\n\"<stdin>\"\n, line\n1\n(\n'un'\n*\n3\n)\n'ium'\n^^^^^\nSyntaxError\n:\ninvalid syntax\nЯкщо ви хочете об’єднати змінні або змінну та літерал, використовуйте\n+\n:\n>>>\nprefix\n+\n'thon'\n'Python'\nРядки можуть бути\nіндексованими\n(з індексом), при цьому перший символ має індекс 0. Немає окремого типу символу; символ - це просто рядок розміру один:\n>>>\nword\n=\n'Python'\n>>>\nword\n[\n0\n]\n# character in position 0\n'P'\n>>>\nword\n[\n5\n]\n# character in position 5\n'n'\nІндекси також можуть бути від’ємними числами, щоб почати відлік справа:\n>>>\nword\n[\n-\n1\n]\n# last character\n'n'\n>>>\nword\n[\n-\n2\n]\n# second-last character\n'o'\n>>>\nword\n[\n-\n6\n]\n'P'\nЗауважте, що оскільки -0 дорівнює 0, від’ємні індекси починаються з -1.\nОкрім індексації, також підтримується\nзрізання\n. В той час як індексація використовується для отримання окремих символів,\nзрізання\nдозволяє отримати підрядок:\n>>>\nword\n[\n0\n:\n2\n]"
+      },
+      {
+        "number": 2,
+        "doc_id": "introduction",
+        "title": "3. Неформальний вступ до Python",
+        "url": "https://docs.python.org/uk/3.14/tutorial/introduction.html",
+        "text": "s[:i]\n+\ns[i:]\nзавжди дорівнює\ns\n:\n>>>\nword\n[:\n2\n]\n+\nword\n[\n2\n:]\n'Python'\n>>>\nword\n[:\n4\n]\n+\nword\n[\n4\n:]\n'Python'\nОдин із способів запам’ятати, як працюють зрізи, — уявити собі індекси як такі, що вказують\nміж\nсимволами, при цьому лівий край першого символу має номер 0. Тоді правий край останнього символу рядка з\nn\nсимволів має індекс\nn\n, наприклад:\n+---+---+---+---+---+---+\n|\nP\n|\ny\n|\nt\n|\nh\n|\no\n|\nn\n|\n+---+---+---+---+---+---+\n0\n1\n2\n3\n4\n5\n6\n-\n6\n-\n5\n-\n4\n-\n3\n-\n2\n-\n1\nПерший рядок чисел задає положення індексів 0…6 у рядку; другий рядок дає відповідні від’ємні індекси. Фрагмент від\ni\nдо\nj\nскладається з усіх символів між краями, позначених\ni\nта\nj\nвідповідно.\nДля невід’ємних індексів довжина зрізу є різницею індексів, якщо обидва знаходяться в межах. Наприклад, довжина\nword[1:3]\nдорівнює 2.\nСпроба використати занадто великий індекс призведе до помилки:\n>>>\nword\n[\n42\n]\n# the word only has 6 characters\nTraceback (most recent call last):\nFile\n\"<stdin>\"\n, line\n1\n, in\n<module>\nIndexError\n:"
+      },
+      {
+        "number": 3,
+        "doc_id": "introduction",
+        "title": "3. Неформальний вступ до Python",
+        "url": "https://docs.python.org/uk/3.14/tutorial/introduction.html",
+        "text": "Окрім індексації, також підтримується\nзрізання\n. В той час як індексація використовується для отримання окремих символів,\nзрізання\nдозволяє отримати підрядок:\n>>>\nword\n[\n0\n:\n2\n]\n# characters from position 0 (included) to 2 (excluded)\n'Py'\n>>>\nword\n[\n2\n:\n5\n]\n# characters from position 2 (included) to 5 (excluded)\n'tho'\nІндекси зрізів мають корисні значення за замовчуванням; пропущений перший індекс за замовчуванням дорівнює нулю, пропущений другий індекс за замовчуванням відповідає розміру рядка, що нарізається.\n>>>\nword\n[:\n2\n]\n# character from the beginning to position 2 (excluded)\n'Py'\n>>>\nword\n[\n4\n:]\n# characters from position 4 (included) to the end\n'on'\n>>>\nword\n[\n-\n2\n:]\n# characters from the second-last (included) to the end\n'on'\nЗверніть увагу, що початок завжди включається, а кінець завжди виключається. Це гарантує, що\ns[:i]\n+\ns[i:]\nзавжди дорівнює\ns\n:\n>>>\nword\n[:\n2\n]\n+\nword\n[\n2\n:]\n'Python'\n>>>\nword\n[:\n4\n]\n+\nword\n[\n4\n:]\n'Python'"
+      }
+    ],
+    "citation_numbers": [],
+    "has_citation": false,
+    "citation_numbers_valid": false,
+    "manual_verdict": "неправильно",
+    "manual_citation_correct": false,
+    "manual_note": "Промах ретриву: знайдені фрагменти про індексацію та зрізи не містять пояснення незмінності рядків."
+  },
+  {
+    "id": 4,
+    "question": "Які значення утворює range(3)?",
+    "reference_answer": "0, 1, 2. Кінцева межа не включається.",
+    "expected_doc_id": "controlflow",
+    "evidence_section": "4.3. Функція range()",
+    "answerable": true,
+    "answer": "Відповідь: Значення утворюють числа 0, 1 та 2.",
+    "sources": [
+      {
+        "number": 1,
+        "doc_id": "controlflow",
+        "title": "4. Більше інструментів керування потоком",
+        "url": "https://docs.python.org/uk/3.14/tutorial/controlflow.html",
+        "text": ">>>\nlist\n(\nrange\n(\n5\n,\n10\n))\n[5, 6, 7, 8, 9]\n>>>\nlist\n(\nrange\n(\n0\n,\n10\n,\n3\n))\n[0, 3, 6, 9]\n>>>\nlist\n(\nrange\n(\n-\n10\n,\n-\n100\n,\n-\n30\n))\n[-10, -40, -70]\nЩоб перебирати індекси послідовності, ви можете поєднати\nrange()\nі\nlen()\nтаким чином:\n>>>\na\n=\n[\n'Mary'\n,\n'had'\n,\n'a'\n,\n'little'\n,\n'lamb'\n]\n>>>\nfor\ni\nin\nrange\n(\nlen\n(\na\n)):\n...\nprint\n(\ni\n,\na\n[\ni\n])\n...\n0 Mary\n1 had\n2 a\n3 little\n4 lamb\nОднак у більшості таких випадків зручно використовувати функцію\nenumerate()\n, див.\nТехніка циклу\n.\nДивна річ трапляється, якщо ви просто друкуєте діапазон:\n>>>\nrange\n(\n10\n)\nrange(0, 10)\nБагато в чому об’єкт, який повертає\nrange()\n, поводиться так, ніби це список, але насправді це не так. Це об’єкт, який повертає послідовні елементи потрібної послідовності, коли ви перебираєте його, але насправді він не входить до списку, таким чином економлячи місце.\nWe say such an object is\niterable\n, that is, suitable as a target for\nfunctions and constructs that expect something from which they can"
+      },
+      {
+        "number": 2,
+        "doc_id": "controlflow",
+        "title": "4. Більше інструментів керування потоком",
+        "url": "https://docs.python.org/uk/3.14/tutorial/controlflow.html",
+        "text": "# Create a sample collection\nusers\n=\n{\n'Hans'\n:\n'active'\n,\n'Éléonore'\n:\n'inactive'\n,\n'景太郎'\n:\n'active'\n}\n# Strategy:  Iterate over a copy\nfor\nuser\n,\nstatus\nin\nusers\n.\ncopy\n()\n.\nitems\n():\nif\nstatus\n==\n'inactive'\n:\ndel\nusers\n[\nuser\n]\n# Strategy:  Create a new collection\nactive_users\n=\n{}\nfor\nuser\n,\nstatus\nin\nusers\n.\nitems\n():\nif\nstatus\n==\n'active'\n:\nactive_users\n[\nuser\n]\n=\nstatus\n4.3.\nФункція\nrange()\nЯкщо вам все-таки потрібно виконати ітерацію по послідовності чисел, стане в нагоді вбудована функція\nrange()\n. Він створює арифметичні прогресії:\n>>>\nfor\ni\nin\nrange\n(\n5\n):\n...\nprint\n(\ni\n)\n...\n0\n1\n2\n3\n4\nДана кінцева точка ніколи не є частиною згенерованої послідовності;\nrange(10)\nгенерує 10 значень, законних індексів для елементів послідовності довжиною 10. Можна дозволити діапазону починатися з іншого числа або вказати інший крок (навіть від’ємний; іноді це називається «крок»):\n>>>\nlist\n(\nrange\n(\n5\n,\n10\n))\n[5, 6, 7, 8, 9]\n>>>\nlist\n(\nrange\n(\n0\n,\n10\n,\n3\n))\n[0, 3, 6, 9]\n>>>\nlist\n(\nrange\n(\n-\n10"
+      },
+      {
+        "number": 3,
+        "doc_id": "controlflow",
+        "title": "4. Більше інструментів керування потоком",
+        "url": "https://docs.python.org/uk/3.14/tutorial/controlflow.html",
+        "text": ">>>\nlist\n(\nrange\n(\n3\n,\n6\n))\n# normal call with separate arguments\n[3, 4, 5]\n>>>\nargs\n=\n[\n3\n,\n6\n]\n>>>\nlist\n(\nrange\n(\n*\nargs\n))\n# call with arguments unpacked from a list\n[3, 4, 5]\nТаким же чином словники можуть надавати аргументи ключових слів за допомогою оператора\n**\n::\n>>>\ndef\nparrot\n(\nvoltage\n,\nstate\n=\n'a stiff'\n,\naction\n=\n'voom'\n):\n...\nprint\n(\n\"-- This parrot wouldn't\"\n,\naction\n,\nend\n=\n' '\n)\n...\nprint\n(\n\"if you put\"\n,\nvoltage\n,\n\"volts through it.\"\n,\nend\n=\n' '\n)\n...\nprint\n(\n\"E's\"\n,\nstate\n,\n\"!\"\n)\n...\n>>>\nd\n=\n{\n\"voltage\"\n:\n\"four million\"\n,\n\"state\"\n:\n\"bleedin' demised\"\n,\n\"action\"\n:\n\"VOOM\"\n}\n>>>\nparrot\n(\n**\nd\n)\n-- This parrot wouldn't VOOM if you put four million volts through it. E's bleedin' demised !\n4.9.6.\nЛямбда-вирази\nНевеликі анонімні функції можна створювати за допомогою ключового слова\nlambda\n. Ця функція повертає суму своїх двох аргументів:\nлямбда\na,\nb:\na+b"
+      }
+    ],
+    "citation_numbers": [],
+    "has_citation": false,
+    "citation_numbers_valid": false,
+    "manual_verdict": "правильно",
+    "manual_citation_correct": false,
+    "manual_note": ""
+  },
+  {
+    "id": 5,
+    "question": "Чим відрізняються break і continue?",
+    "reference_answer": "break завершує найближчий цикл, а continue переходить до наступної ітерації.",
+    "expected_doc_id": "controlflow",
+    "evidence_section": "Розділи про break і continue",
+    "answerable": true,
+    "answer": "Break і continue - це два ключових слова для управління процесами з циклами в Python.\n\n- Break - це ключове слово, що завершує об'єктний цикл (for або while). Значення break викликає функціональність циклу, оскільки він виконується у кожному переборі значень циклу. Цей ключове слово виконується при кожному перетворенні циклу, поки не буде викликана інша командою, що виконується в циклі.\n\n- Continue - це ключове слово, що виконується при кожному перетворенні циклу, поки не буде викликана інша командою, що виконується в циклі. Continue виконується без виконання інших команд в циклі, поки не буде викликана інша команда, що виконується в циклі.\n\nВідповідь на питання: Break завершує об'єктний цикл, а Continue виконується при кожному перетворенні циклу, поки не буде викликана інша команда, що виконується в циклі.",
+    "sources": [
+      {
+        "number": 1,
+        "doc_id": "controlflow",
+        "title": "4. Більше інструментів керування потоком",
+        "url": "https://docs.python.org/uk/3.14/tutorial/controlflow.html",
+        "text": "We say such an object is\niterable\n, that is, suitable as a target for\nfunctions and constructs that expect something from which they can\nobtain successive items until the supply is\nexhausted\n.  We have seen that\nthe\nfor\nstatement is such a construct, while an example of a function\nthat takes an iterable is\nsum()\n:\n>>>\nsum\n(\nrange\n(\n4\n))\n# 0 + 1 + 2 + 3\n6\nLater we will see more functions that return iterables and take iterables as\narguments.  In chapter\nСтруктури даних\n, we will discuss\nlist()\nin more\ndetail.\n4.4.\nbreak\nand\ncontinue\nStatements\nThe\nbreak\nstatement breaks out of the innermost enclosing\nfor\nor\nwhile\nloop:\n>>>\nfor\nn\nin\nrange\n(\n2\n,\n10\n):\n...\nfor\nx\nin\nrange\n(\n2\n,\nn\n):\n...\nif\nn\n%\nx\n==\n0\n:\n...\nprint\n(\nf\n\"\n{\nn\n}\nequals\n{\nx\n}\n*\n{\nn\n//\nx\n}\n\"\n)\n...\nbreak\n...\n4 equals 2 * 2\n6 equals 2 * 3\n8 equals 2 * 4\n9 equals 3 * 3\nThe\ncontinue\nstatement continues with the next\niteration of the loop:\n>>>\nfor\nnum\nin\nrange\n(\n2\n,\n10\n):\n...\nif\nnum\n%\n2\n==\n0\n:\n...\nprint\n(\nf\n\"Found an even number\n{\nnum"
+      },
+      {
+        "number": 2,
+        "doc_id": "errors",
+        "title": "8. Помилки та винятки",
+        "url": "https://docs.python.org/uk/3.14/tutorial/errors.html",
+        "text": "KeyboardInterrupt\n.\n>>>\nwhile\nTrue\n:\n...\ntry\n:\n...\nx\n=\nint\n(\ninput\n(\n\"Please enter a number: \"\n))\n...\nbreak\n...\nexcept\nValueError\n:\n...\nprint\n(\n\"Oops!  That was no valid number.  Try again...\"\n)\n...\nОператор\ntry\nпрацює наступним чином.\nСпочатку виконується пропозиція\ntry\n(вираз(и) між ключовими словами\ntry\nі\nexcept\n).\nЯкщо винятків не відбувається, пункт\nexcept\nпропускається, і виконання оператора\ntry\nзавершується.\nЯкщо під час виконання пропозиції\ntry\nвиникає виняток, решта пропозиції пропускається. Тоді, якщо його тип відповідає винятку, названому за ключовим словом\nexcept\n, виконується\nexcept\n, а потім виконання продовжується після блоку try/except.\nIf an exception occurs which does not match the exception named in the\nexcept\nclause\n, it is passed on to outer\ntry\nstatements; if no handler is\nfound, it is an\nunhandled exception\nand execution stops with an error message.\nA\ntry\nstatement may have more than one\nexcept clause\n, to specify"
+      },
+      {
+        "number": 3,
+        "doc_id": "controlflow",
+        "title": "4. Більше інструментів керування потоком",
+        "url": "https://docs.python.org/uk/3.14/tutorial/controlflow.html",
+        "text": "the\nfor\nloop,\nnot\nthe\nif\nstatement.)\nOne way to think of the else clause is to imagine it paired with the\nif\ninside the loop.  As the loop executes, it will run a sequence like\nif/if/if/else. The\nif\nis inside the loop, encountered a number of times. If\nthe condition is ever true, a\nbreak\nwill happen. If the condition is never\ntrue, the\nelse\nclause outside the loop will execute.\nWhen used with a loop, the\nelse\nclause has more in common with the\nelse\nclause of a\ntry\nstatement than it does with that of\nif\nstatements: a\ntry\nstatement’s\nelse\nclause runs when no exception\noccurs, and a loop’s\nelse\nclause runs when no\nbreak\noccurs. For more on\nthe\ntry\nstatement and exceptions, see\nОбробка винятків\n.\n4.6.\npass\nІнструкції\nОператор\npass\nнічого не робить. Його можна використовувати, коли оператор потрібен синтаксично, але програма не вимагає жодних дій. Наприклад:\n>>>\nwhile\nTrue\n:\n...\npass\n# Busy-wait for keyboard interrupt (Ctrl+C)\n..."
+      }
+    ],
+    "citation_numbers": [],
+    "has_citation": false,
+    "citation_numbers_valid": false,
+    "manual_verdict": "неправильно",
+    "manual_citation_correct": false,
+    "manual_note": "Помилка генерації: джерело правильно пояснює break і continue, але відповідь спотворює зміст."
+  },
+  {
+    "id": 6,
+    "question": "Коли обчислюються значення аргументів функції за замовчуванням?",
+    "reference_answer": "Один раз під час визначення функції.",
+    "expected_doc_id": "controlflow",
+    "evidence_section": "4.9.1. Значення аргументів за замовчуванням",
+    "answerable": true,
+    "answer": "Значення аргументів функції за замовчуванням оцінюються лише один раз. Це має значення, коли за умовчанням є змінний об’єкт, наприклад список, словник або екземпляри більшості класів. Наприклад, наступна функція накопичує аргументи, передані їй під час наступних викликів:\n\n```python\ndef f(a, L=[]):\n    L.append(a)\n    return L\n```\n\nТаким чином, на перший момент функція повертає список `[1]`, але якщо вона буде викликатися повторно, то результат буде `[1, 2]`.",
+    "sources": [
+      {
+        "number": 1,
+        "doc_id": "controlflow",
+        "title": "4. Більше інструментів керування потоком",
+        "url": "https://docs.python.org/uk/3.14/tutorial/controlflow.html",
+        "text": "ask_ok('Ви\nдійсно\nхочете\nвийти?')\nнадання одного з необов’язкових аргументів:\nask_ok('ОК\nперезаписати\nфайл?',\n2)\nабо навіть надавши всі аргументи:\nask_ok('Добре\nперезаписати\nфайл?',\n2,\n'Давай,\nтільки\nтак\nчи\nні!')\nУ цьому прикладі також представлено ключове слово\nin\n. Це перевіряє, чи містить послідовність певне значення.\nЗначення за замовчуванням оцінюються в точці визначення функції в області\ndefining\n, так що:\ni\n=\n5\ndef\nf\n(\narg\n=\ni\n):\nprint\n(\narg\n)\ni\n=\n6\nf\n()\nнадрукує\n5\n.\nВажливе попередження:\nЗначення за замовчуванням оцінюється лише один раз. Це має значення, коли за умовчанням є змінний об’єкт, наприклад список, словник або екземпляри більшості класів. Наприклад, наступна функція накопичує аргументи, передані їй під час наступних викликів:\ndef\nf\n(\na\n,\nL\n=\n[]):\nL\n.\nappend\n(\na\n)\nreturn\nL\nprint\n(\nf\n(\n1\n))\nprint\n(\nf\n(\n2\n))\nprint\n(\nf\n(\n3\n))\nЦе надрукує\n[\n1\n]\n[\n1\n,\n2\n]\n[\n1\n,\n2\n,\n3\n]"
+      },
+      {
+        "number": 2,
+        "doc_id": "controlflow",
+        "title": "4. Більше інструментів керування потоком",
+        "url": "https://docs.python.org/uk/3.14/tutorial/controlflow.html",
+        "text": "Виконання\nфункції вводить нову таблицю символів, яка використовується для локальних змінних функції. Точніше, усі призначення змінних у функції зберігають значення в локальній таблиці символів; тоді як посилання на змінні спочатку шукають у локальній таблиці символів, потім у локальних таблицях символів охоплюючих функцій, потім у глобальній таблиці символів і, нарешті, у таблиці вбудованих імен. Таким чином, глобальним змінним і змінним охоплюючих функцій не можна безпосередньо присвоїти значення в межах функції (якщо для глобальних змінних, названих у операторі\nglobal\n, або для змінних охоплюючих функцій, названих у\nnonlocal\n), хоча на них можна посилатися.\nФактичні параметри (аргументи) виклику функції вводяться в локальну таблицю символів викликаної функції під час її виклику; таким чином, аргументи передаються за допомогою\nвиклику за значенням\n(де\nзначення\nзавжди є\nпосиланням\nна об’єкт, а не значенням об’єкта).\n[\n1\n]"
+      },
+      {
+        "number": 3,
+        "doc_id": "controlflow",
+        "title": "4. Більше інструментів керування потоком",
+        "url": "https://docs.python.org/uk/3.14/tutorial/controlflow.html",
+        "text": "Використовуйте ключові слова лише тоді, коли імена мають значення, а визначення функції є більш зрозумілим через чіткі імена або ви хочете запобігти тому, щоб користувачі покладалися на позицію переданого аргументу.\nДля API використовуйте тільки позиційний, щоб запобігти несправним змінам API, якщо назву параметра буде змінено в майбутньому.\n4.9.4.\nСписки довільних аргументів\nНарешті, найменш часто використовуваний варіант - це вказати, що функція може бути викликана з довільною кількістю аргументів. Ці аргументи будуть загорнуті в кортеж (див.\nКортежі та послідовності\n). Перед змінною кількістю аргументів може бути нуль або більше нормальних аргументів.\ndef\nwrite_multiple_items\n(\nfile\n,\nseparator\n,\n*\nargs\n):\nfile\n.\nwrite\n(\nseparator\n.\njoin\n(\nargs\n))\nЗазвичай ці\nваріативні\nаргументи будуть останніми в списку формальних параметрів, оскільки вони збирають усі вхідні аргументи, що залишилися, які передаються функції. Будь-які формальні параметри, які виникають після параметра\n*args"
+      }
+    ],
+    "citation_numbers": [
+      1
+    ],
+    "has_citation": true,
+    "citation_numbers_valid": true,
+    "manual_verdict": "частково",
+    "manual_citation_correct": false,
+    "manual_note": "Вказано одноразове обчислення, але не уточнено, що воно відбувається під час визначення функції."
+  },
+  {
+    "id": 7,
+    "question": "Які методи списку використовують для додавання й вилучення елемента зі стека?",
+    "reference_answer": "append() додає елемент у кінець, pop() вилучає останній.",
+    "expected_doc_id": "datastructures",
+    "evidence_section": "5.1.1. Використання списків як стеків",
+    "answerable": true,
+    "answer": "Методи списку, які використовують для додавання й вилучення елемента зі стека:\n\n1. append() - додає елемент до кінця списку.\n\n2. pop() без аргументів - вилучає і повертає елемент з кінця списку.\n\n3. extend(iterable) - додає всі елементи ітерабельного об'єкту до списку.\n\n4. insert(index, value) - вставляє елемент у задану позицію.\n\n5. remove(value) - видаляє перший елемент зі списку, який дорівнює заданому значенню.",
+    "sources": [
+      {
+        "number": 1,
+        "doc_id": "datastructures",
+        "title": "5. Структури даних",
+        "url": "https://docs.python.org/uk/3.14/tutorial/datastructures.html",
+        "text": "ordering relation.  For example,\n3+4j\n<\n5+7j\nisn’t a valid\ncomparison.\n5.1.1.\nВикористання списків як стеків\nThe list methods make it very easy to use a list as a stack, where the last\nelement added is the first element retrieved («last-in, first-out»).  To add an\nitem to the top of the stack, use\nappend()\n.  To retrieve an item from the\ntop of the stack, use\npop()\nwithout an explicit index.  For example:\n>>>\nstack\n=\n[\n3\n,\n4\n,\n5\n]\n>>>\nstack\n.\nappend\n(\n6\n)\n>>>\nstack\n.\nappend\n(\n7\n)\n>>>\nstack\n[3, 4, 5, 6, 7]\n>>>\nstack\n.\npop\n()\n7\n>>>\nstack\n[3, 4, 5, 6]\n>>>\nstack\n.\npop\n()\n6\n>>>\nstack\n.\npop\n()\n5\n>>>\nstack\n[3, 4]\n5.1.2.\nВикористання списків як черг\nIt is also possible to use a list as a queue, where the first element added is\nthe first element retrieved («first-in, first-out»); however, lists are not\nefficient for this purpose.  While appends and pops from the end of list are\nfast, doing inserts or pops from the beginning of a list is slow (because all"
+      },
+      {
+        "number": 2,
+        "doc_id": "datastructures",
+        "title": "5. Структури даних",
+        "url": "https://docs.python.org/uk/3.14/tutorial/datastructures.html",
+        "text": "5.\nСтруктури даних\nУ цьому розділі більш детально описано деякі речі, про які ви вже вивчили, а також додано деякі нові речі.\n5.1.\nБільше про списки\nThe\nlist\ndata type has some more methods. Here are all\nof the methods of list objects:\nlist.\nappend\n(\nvalue\n,\n/\n)\nAdd an item to the end of the list.  Similar to\na[len(a):]\n=\n[x]\n.\nlist.\nextend\n(\niterable\n,\n/\n)\nExtend the list by appending all the items from the iterable.  Similar to\na[len(a):]\n=\niterable\n.\nlist.\ninsert\n(\nindex\n,\nvalue\n,\n/\n)\nВставте елемент у задану позицію. Перший аргумент — це індекс елемента, перед яким потрібно вставити, тому\na.insert(0,\nx)\nвставляє на початку списку, а\na.insert(len(a),\nx)\nеквівалентно\na.append(x)\n.\nlist.\nremove\n(\nvalue\n,\n/\n)\nRemove the first item from the list whose value is equal to\nvalue\n.  It raises a\nValueError\nif there is no such item.\nlist.\npop\n(\nindex\n=\n-1\n,\n/\n)\nRemove the item at the given position in the list, and return it.  If no index\nis specified,\na.pop()"
+      },
+      {
+        "number": 3,
+        "doc_id": "controlflow",
+        "title": "4. Більше інструментів керування потоком",
+        "url": "https://docs.python.org/uk/3.14/tutorial/controlflow.html",
+        "text": "Використовуйте ключові слова лише тоді, коли імена мають значення, а визначення функції є більш зрозумілим через чіткі імена або ви хочете запобігти тому, щоб користувачі покладалися на позицію переданого аргументу.\nДля API використовуйте тільки позиційний, щоб запобігти несправним змінам API, якщо назву параметра буде змінено в майбутньому.\n4.9.4.\nСписки довільних аргументів\nНарешті, найменш часто використовуваний варіант - це вказати, що функція може бути викликана з довільною кількістю аргументів. Ці аргументи будуть загорнуті в кортеж (див.\nКортежі та послідовності\n). Перед змінною кількістю аргументів може бути нуль або більше нормальних аргументів.\ndef\nwrite_multiple_items\n(\nfile\n,\nseparator\n,\n*\nargs\n):\nfile\n.\nwrite\n(\nseparator\n.\njoin\n(\nargs\n))\nЗазвичай ці\nваріативні\nаргументи будуть останніми в списку формальних параметрів, оскільки вони збирають усі вхідні аргументи, що залишилися, які передаються функції. Будь-які формальні параметри, які виникають після параметра\n*args"
+      }
+    ],
+    "citation_numbers": [],
+    "has_citation": false,
+    "citation_numbers_valid": false,
+    "manual_verdict": "правильно",
+    "manual_citation_correct": false,
+    "manual_note": ""
+  },
+  {
+    "id": 8,
+    "question": "Як створити порожній словник?",
+    "reference_answer": "За допомогою {} або dict().",
+    "expected_doc_id": "datastructures",
+    "evidence_section": "5.5. Словники",
+    "answerable": true,
+    "answer": "Щоб створити порожній словник, використайте фразу `{}`.",
+    "sources": [
+      {
+        "number": 1,
+        "doc_id": "datastructures",
+        "title": "5. Структури даних",
+        "url": "https://docs.python.org/uk/3.14/tutorial/datastructures.html",
+        "text": "«associative memories» or «associative arrays».  Unlike sequences, which are\nindexed by a range of numbers, dictionaries are indexed by\nkeys\n, which can be\nany immutable type; strings and numbers can always be keys.  Tuples can be used\nas keys if they contain only strings, numbers, or tuples; if a tuple contains\nany mutable object either directly or indirectly, it cannot be used as a key.\nYou can’t use lists as keys, since lists can be modified in place using index\nassignments, slice assignments, or methods like\nappend()\nand\nextend()\n.\nНайкраще думати про словник як про набір пар\nключ:значення\nз вимогою, щоб ключі були унікальними (в межах одного словника). Пара фігурних дужок створює порожній словник:\n{}\n. Розміщення розділених комами списку пар ключ:значення в фігурних дужках додає початкові пари ключ:значення до словника; це також спосіб написання словників на виході.\nThe main operations on a dictionary are storing a value with some key and"
+      },
+      {
+        "number": 2,
+        "doc_id": "controlflow",
+        "title": "4. Більше інструментів керування потоком",
+        "url": "https://docs.python.org/uk/3.14/tutorial/controlflow.html",
+        "text": "# Create a sample collection\nusers\n=\n{\n'Hans'\n:\n'active'\n,\n'Éléonore'\n:\n'inactive'\n,\n'景太郎'\n:\n'active'\n}\n# Strategy:  Iterate over a copy\nfor\nuser\n,\nstatus\nin\nusers\n.\ncopy\n()\n.\nitems\n():\nif\nstatus\n==\n'inactive'\n:\ndel\nusers\n[\nuser\n]\n# Strategy:  Create a new collection\nactive_users\n=\n{}\nfor\nuser\n,\nstatus\nin\nusers\n.\nitems\n():\nif\nstatus\n==\n'active'\n:\nactive_users\n[\nuser\n]\n=\nstatus\n4.3.\nФункція\nrange()\nЯкщо вам все-таки потрібно виконати ітерацію по послідовності чисел, стане в нагоді вбудована функція\nrange()\n. Він створює арифметичні прогресії:\n>>>\nfor\ni\nin\nrange\n(\n5\n):\n...\nprint\n(\ni\n)\n...\n0\n1\n2\n3\n4\nДана кінцева точка ніколи не є частиною згенерованої послідовності;\nrange(10)\nгенерує 10 значень, законних індексів для елементів послідовності довжиною 10. Можна дозволити діапазону починатися з іншого числа або вказати інший крок (навіть від’ємний; іноді це називається «крок»):\n>>>\nlist\n(\nrange\n(\n5\n,\n10\n))\n[5, 6, 7, 8, 9]\n>>>\nlist\n(\nrange\n(\n0\n,\n10\n,\n3\n))\n[0, 3, 6, 9]\n>>>\nlist\n(\nrange\n(\n-\n10"
+      },
+      {
+        "number": 3,
+        "doc_id": "controlflow",
+        "title": "4. Більше інструментів керування потоком",
+        "url": "https://docs.python.org/uk/3.14/tutorial/controlflow.html",
+        "text": ">>>\npairs\n=\n[(\n1\n,\n'one'\n),\n(\n2\n,\n'two'\n),\n(\n3\n,\n'three'\n),\n(\n4\n,\n'four'\n)]\n>>>\npairs\n.\nsort\n(\nkey\n=\nlambda\npair\n:\npair\n[\n1\n])\n>>>\npairs\n[(4, 'four'), (1, 'one'), (3, 'three'), (2, 'two')]\n4.9.7.\nРядки документації\nОсь деякі умовності щодо вмісту та форматування рядків документації.\nПерший рядок завжди має бути коротким, лаконічним описом призначення об’єкта. Для стислості, він не повинен явно вказувати ім’я чи тип об’єкта, оскільки вони доступні іншими засобами (окрім випадків, коли ім’я є дієсловом, що описує роботу функції). Цей рядок повинен починатися з великої літери і закінчуватися крапкою.\nЯкщо в рядку документації є більше рядків, другий рядок має бути порожнім, візуально відокремлюючи резюме від решти опису. Наступні рядки мають бути одним або декількома абзацами, що описують умови виклику об’єкта, його побічні ефекти тощо.\nThe Python parser strips indentation from multi-line string literals when they\nserve as module, class, or function docstrings."
+      }
+    ],
+    "citation_numbers": [],
+    "has_citation": false,
+    "citation_numbers_valid": false,
+    "manual_verdict": "правильно",
+    "manual_citation_correct": false,
+    "manual_note": ""
+  },
+  {
+    "id": 9,
+    "question": "Як створити порожню множину?",
+    "reference_answer": "За допомогою set(). Запис {} створює порожній словник.",
+    "expected_doc_id": "datastructures",
+    "evidence_section": "5.4. Множини",
+    "answerable": true,
+    "answer": "У наданих документах немає достатньої інформації.",
+    "sources": [
+      {
+        "number": 1,
+        "doc_id": "controlflow",
+        "title": "4. Більше інструментів керування потоком",
+        "url": "https://docs.python.org/uk/3.14/tutorial/controlflow.html",
+        "text": "# Create a sample collection\nusers\n=\n{\n'Hans'\n:\n'active'\n,\n'Éléonore'\n:\n'inactive'\n,\n'景太郎'\n:\n'active'\n}\n# Strategy:  Iterate over a copy\nfor\nuser\n,\nstatus\nin\nusers\n.\ncopy\n()\n.\nitems\n():\nif\nstatus\n==\n'inactive'\n:\ndel\nusers\n[\nuser\n]\n# Strategy:  Create a new collection\nactive_users\n=\n{}\nfor\nuser\n,\nstatus\nin\nusers\n.\nitems\n():\nif\nstatus\n==\n'active'\n:\nactive_users\n[\nuser\n]\n=\nstatus\n4.3.\nФункція\nrange()\nЯкщо вам все-таки потрібно виконати ітерацію по послідовності чисел, стане в нагоді вбудована функція\nrange()\n. Він створює арифметичні прогресії:\n>>>\nfor\ni\nin\nrange\n(\n5\n):\n...\nprint\n(\ni\n)\n...\n0\n1\n2\n3\n4\nДана кінцева точка ніколи не є частиною згенерованої послідовності;\nrange(10)\nгенерує 10 значень, законних індексів для елементів послідовності довжиною 10. Можна дозволити діапазону починатися з іншого числа або вказати інший крок (навіть від’ємний; іноді це називається «крок»):\n>>>\nlist\n(\nrange\n(\n5\n,\n10\n))\n[5, 6, 7, 8, 9]\n>>>\nlist\n(\nrange\n(\n0\n,\n10\n,\n3\n))\n[0, 3, 6, 9]\n>>>\nlist\n(\nrange\n(\n-\n10"
+      },
+      {
+        "number": 2,
+        "doc_id": "datastructures",
+        "title": "5. Структури даних",
+        "url": "https://docs.python.org/uk/3.14/tutorial/datastructures.html",
+        "text": "enumerate()\n.\n>>>\nfor\ni\n,\nv\nin\nenumerate\n([\n'tic'\n,\n'tac'\n,\n'toe'\n]):\n...\nprint\n(\ni\n,\nv\n)\n...\n0 tic\n1 tac\n2 toe\nЩоб перейти до двох або більше послідовностей одночасно, записи можна поєднати з функцією\nzip()\n.\n>>>\nquestions\n=\n[\n'name'\n,\n'quest'\n,\n'favorite color'\n]\n>>>\nanswers\n=\n[\n'lancelot'\n,\n'the holy grail'\n,\n'blue'\n]\n>>>\nfor\nq\n,\na\nin\nzip\n(\nquestions\n,\nanswers\n):\n...\nprint\n(\n'What is your\n{0}\n?  It is\n{1}\n.'\n.\nformat\n(\nq\n,\na\n))\n...\nWhat is your name?  It is lancelot.\nWhat is your quest?  It is the holy grail.\nWhat is your favorite color?  It is blue.\nЩоб виконати цикл у зворотному напрямку, спочатку вкажіть послідовність у прямому напрямку, а потім викличте функцію\nreversed()\n.\n>>>\nfor\ni\nin\nreversed\n(\nrange\n(\n1\n,\n10\n,\n2\n)):\n...\nprint\n(\ni\n)\n...\n9\n7\n5\n3\n1\nЩоб перейти до послідовності у відсортованому порядку, використовуйте функцію\nsorted()\n, яка повертає новий відсортований список, залишаючи джерело без змін.\n>>>\nbasket\n=\n[\n'apple'\n,\n'orange'\n,\n'apple'\n,\n'pear'\n,\n'orange'\n,\n'banana'"
+      },
+      {
+        "number": 3,
+        "doc_id": "introduction",
+        "title": "3. Неформальний вступ до Python",
+        "url": "https://docs.python.org/uk/3.14/tutorial/introduction.html",
+        "text": "<\n(less than),\n>\n(більше),\n==\n(дорівнює),\n<=\n(less than or equal to),\n>\n=\n(більше або дорівнює to) і\n!=\n(не дорівнює).\nТіло\nциклу має\nвідступ\n: відступ — це спосіб групування операторів у Python. У інтерактивному запиті ви повинні ввести табуляцію або пробіл для кожного рядка з відступом. На практиці ви підготуєте складніші введення для Python за допомогою текстового редактора; усі пристойні текстові редактори мають функцію автоматичного відступу. Коли складений оператор вводиться в інтерактивному режимі, після нього має йти порожній рядок, щоб вказати завершення (оскільки аналізатор не може вгадати, коли ви ввели останній рядок). Зауважте, що кожен рядок у базовому блоці має мати однаковий відступ.\nThe\nprint()\nfunction writes the value of the argument(s) it is given.\nIt differs from just writing the expression you want to write (as we did\nearlier in the calculator examples) in the way it handles multiple arguments,"
+      }
+    ],
+    "citation_numbers": [],
+    "has_citation": false,
+    "citation_numbers_valid": false,
+    "manual_verdict": "неправильно",
+    "manual_citation_correct": false,
+    "manual_note": "Промах ретриву: фрагмент документа datastructures стосується ітерації, а не створення порожньої множини."
+  },
+  {
+    "id": 10,
+    "question": "Що таке модуль у Python?",
+    "reference_answer": "Файл із визначеннями та інструкціями Python; ім'я файла має суфікс .py.",
+    "expected_doc_id": "modules",
+    "evidence_section": "6. Модулі",
+    "answerable": true,
+    "answer": "Модуль у Python - це файл, що містить визначення та оператори Python. Ім’я файлу - це ім’я модуля з суфіксом .py. У межах модуля ім’я модуля (у вигляді рядка) доступне як значення глобальної змінної __name__.",
+    "sources": [
+      {
+        "number": 1,
+        "doc_id": "modules",
+        "title": "6. Модулі",
+        "url": "https://docs.python.org/uk/3.14/tutorial/modules.html",
+        "text": "модулем\n; визначення з модуля можна\nімпортувати\nв інші модулі або в\nголовний\nмодуль (набір змінних, до яких ви маєте доступ у сценарії, що виконується на верхньому рівні та в режимі калькулятора).\nМодуль — це файл, що містить визначення та оператори Python. Ім’я файлу — це ім’я модуля з суфіксом\n.py\n. У межах модуля ім’я модуля (у вигляді рядка) доступне як значення глобальної змінної\n__name__\n. Наприклад, скористайтеся своїм улюбленим текстовим редактором, щоб створити файл під назвою\nfibo.py\nу поточному каталозі з таким вмістом:\n# Fibonacci numbers module\ndef\nfib\n(\nn\n):\n\"\"\"Write Fibonacci series up to n.\"\"\"\na\n,\nb\n=\n0\n,\n1\nwhile\na\n<\nn\n:\nprint\n(\na\n,\nend\n=\n' '\n)\na\n,\nb\n=\nb\n,\na\n+\nb\nprint\n()\ndef\nfib2\n(\nn\n):\n\"\"\"Return Fibonacci series up to n.\"\"\"\nresult\n=\n[]\na\n,\nb\n=\n0\n,\n1\nwhile\na\n<\nn\n:\nresult\n.\nappend\n(\na\n)\na\n,\nb\n=\nb\n,\na\n+\nb\nreturn\nresult\nТепер увійдіть до інтерпретатора Python та імпортуйте цей модуль за допомогою наступної команди:\n>>>\nimport\nfibo"
+      },
+      {
+        "number": 2,
+        "doc_id": "modules",
+        "title": "6. Модулі",
+        "url": "https://docs.python.org/uk/3.14/tutorial/modules.html",
+        "text": "__pycache__/spam.cpython-33.pyc\n. Ця угода про іменування дозволяє співіснувати скомпільованим модулям з різних випусків і різних версій Python.\nPython порівнює дату модифікації вихідного коду зі скомпільованою версією, щоб перевірити, чи вона застаріла та потребує перекомпіляції. Це повністю автоматичний процес. Крім того, скомпільовані модулі не залежать від платформи, тому одна й та сама бібліотека може використовуватися між системами з різними архітектурами.\nPython не перевіряє кеш у двох випадках. По-перше, він завжди перекомпілює і не зберігає результат для модуля, який завантажується безпосередньо з командного рядка. По-друге, він не перевіряє кеш, якщо немає вихідного модуля. Щоб підтримувати дистрибутив без вихідного коду (лише скомпільований), скомпільований модуль має бути у вихідному каталозі, а вихідного модуля не повинно бути.\nДеякі поради експертам:\nВи можете використовувати перемикачі\n-O\nабо\n-OO\nу команді Python, щоб зменшити розмір скомпільованого модуля. Перемикач\n-O"
+      },
+      {
+        "number": 3,
+        "doc_id": "modules",
+        "title": "6. Модулі",
+        "url": "https://docs.python.org/uk/3.14/tutorial/modules.html",
+        "text": "6.\nМодулі\nЯкщо ви вийшли з інтерпретатора Python і ввели його знову, зроблені вами визначення (функції та змінні) буде втрачено. Тому, якщо ви хочете написати дещо довшу програму, вам краще використовувати текстовий редактор, щоб підготувати вхідні дані для інтерпретатора, а замість цього запустити її з цим файлом як вхідними. Це відоме як створення\nсценарію\n. Коли ваша програма стає довшою, ви можете розділити її на кілька файлів для полегшення обслуговування. Ви також можете використати зручну функцію, яку ви написали в кількох програмах, не копіюючи її визначення в кожну програму.\nДля підтримки цього Python має спосіб помістити визначення у файл і використовувати їх у сценарії або в інтерактивному екземплярі інтерпретатора. Такий файл називається\nмодулем\n; визначення з модуля можна\nімпортувати\nв інші модулі або в\nголовний\nмодуль (набір змінних, до яких ви маєте доступ у сценарії, що виконується на верхньому рівні та в режимі калькулятора)."
+      }
+    ],
+    "citation_numbers": [],
+    "has_citation": false,
+    "citation_numbers_valid": false,
+    "manual_verdict": "правильно",
+    "manual_citation_correct": false,
+    "manual_note": ""
+  },
+  {
+    "id": 11,
+    "question": "Яке значення має __name__, коли модуль запускають як головну програму?",
+    "reference_answer": "Значення '__main__'.",
+    "expected_doc_id": "modules",
+    "evidence_section": "6.1.1. Виконання модулів як сценаріїв",
+    "answerable": true,
+    "answer": "Значення __name__ дорівнює \"__main__\", коли модуль запускають як головну програму.",
+    "sources": [
+      {
+        "number": 1,
+        "doc_id": "modules",
+        "title": "6. Модулі",
+        "url": "https://docs.python.org/uk/3.14/tutorial/modules.html",
+        "text": "__name__\nвстановленим на\n\"__main__\"\n. Це означає, що додавши цей код у кінці вашого модуля:\nif\n__name__\n==\n\"__main__\"\n:\nimport\nsys\nfib\n(\nint\n(\nsys\n.\nargv\n[\n1\n]))\nви можете зробити файл придатним для використання як сценарій, а також як імпортований модуль, оскільки код, який аналізує командний рядок, запускається, лише якщо модуль виконується як «основний» файл:\n$\npython\nfibo.py\n50\n0 1 1 2 3 5 8 13 21 34\nЯкщо модуль імпортовано, код не виконується:\n>>>\nimport\nfibo\n>>>\nЦе часто використовується або для забезпечення зручного інтерфейсу користувача для модуля, або для цілей тестування (запуск модуля як сценарію виконує набір тестів).\n6.1.2.\nШлях пошуку модуля\nWhen a module named\nspam\nis imported, the interpreter first searches for\na built-in module with that name. These module names are listed in\nsys.builtin_module_names\n. If not found, it then searches for a file\nnamed\nspam.py\nin a list of directories given by the variable\nsys.path\n.\nsys.path\nis initialized from these locations:"
+      },
+      {
+        "number": 2,
+        "doc_id": "modules",
+        "title": "6. Модулі",
+        "url": "https://docs.python.org/uk/3.14/tutorial/modules.html",
+        "text": "6.1.\nДетальніше про модулі\nМодуль може містити виконувані оператори, а також визначення функцій. Ці оператори призначені для ініціалізації модуля. Вони виконуються лише\nвперше\n, коли ім’я модуля зустрічається в операторі імпорту.\n[\n1\n]\n(Вони також запускаються, якщо файл виконується як сценарій.)\nEach module has its own private namespace, which is used as the global namespace\nby all functions defined in the module. Thus, the author of a module can\nuse global variables in the module without worrying about accidental clashes\nwith a user’s global variables. On the other hand, if you know what you are\ndoing you can touch a module’s global variables with the same notation used to\nrefer to its functions,\nmodname.itemname\n.\nModules can import other modules.  It is customary but not required to place all\nimport\nstatements at the beginning of a module (or script, for that\nmatter).  The imported module names, if placed at the top level of a module"
+      },
+      {
+        "number": 3,
+        "doc_id": "modules",
+        "title": "6. Модулі",
+        "url": "https://docs.python.org/uk/3.14/tutorial/modules.html",
+        "text": "import\nstatements at the beginning of a module (or script, for that\nmatter).  The imported module names, if placed at the top level of a module\n(outside any functions or classes), are added to the module’s global namespace.\nThere is a variant of the\nimport\nstatement that imports names from a\nmodule directly into the importing module’s namespace.  For example:\n>>>\nfrom\nfibo\nimport\nfib\n,\nfib2\n>>>\nfib\n(\n500\n)\n0 1 1 2 3 5 8 13 21 34 55 89 144 233 377\nThis does not introduce the module name from which the imports are taken in the\nlocal namespace (so in the example,\nfibo\nis not defined).\nІснує навіть варіант імпорту всіх імен, які визначає модуль:\n>>>\nfrom\nfibo\nimport\n*\n>>>\nfib\n(\n500\n)\n0 1 1 2 3 5 8 13 21 34 55 89 144 233 377\nЦе імпортує всі імена, крім тих, що починаються з підкреслення (\n_\n). У більшості випадків програмісти Python не використовують цю можливість, оскільки вона вводить невідомий набір імен в інтерпретатор, можливо, приховуючи деякі речі, які ви вже визначили."
+      }
+    ],
+    "citation_numbers": [],
+    "has_citation": false,
+    "citation_numbers_valid": false,
+    "manual_verdict": "правильно",
+    "manual_citation_correct": false,
+    "manual_note": ""
+  },
+  {
+    "id": 12,
+    "question": "Який метод читає весь вміст відкритого текстового файлу?",
+    "reference_answer": "f.read() без аргументу розміру.",
+    "expected_doc_id": "inputoutput",
+    "evidence_section": "7.2.1. Методи файлових об'єктів",
+    "answerable": true,
+    "answer": "Метод, який читає весь вміст відкритого текстового файлу, - `f.read()`.",
+    "sources": [
+      {
+        "number": 1,
+        "doc_id": "inputoutput",
+        "title": "7. Вхід і вихід",
+        "url": "https://docs.python.org/uk/3.14/tutorial/inputoutput.html",
+        "text": ">>>\nf\n.\nclose\n()\n>>>\nf\n.\nread\n()\nTraceback (most recent call last):\nFile\n\"<stdin>\"\n, line\n1\n, in\n<module>\nValueError\n:\nI/O operation on closed file.\n7.2.1.\nМетоди файлових об’єктів\nУ решті прикладів у цьому розділі буде припущено, що файловий об’єкт під назвою\nf\nуже створено.\nЩоб прочитати вміст файлу, викличте\nf.read(size)\n, який зчитує певну кількість даних і повертає їх як рядок (у текстовому режимі) або об’єкт байтів (у двійковому режимі).\nрозмір\nє необов’язковим числовим аргументом. Якщо\nsize\nпропущений або негативний, весь вміст файлу буде прочитано та повернено; це ваша проблема, якщо розмір файлу вдвічі перевищує пам’ять вашої машини. В іншому випадку зчитуються та повертаються щонайбільше\nsize\nсимволів (у текстовому режимі) або\nsize\nбайтів (у двійковому режимі). Якщо досягнуто кінця файлу, f.read() поверне порожній рядок (\n''\n).\n>>>\nf\n.\nread\n()\n'This is the entire file.\\n'\n>>>\nf\n.\nread\n()\n''\nf.readline()\nчитає один рядок із файлу; символ нового рядка (\n\\n"
+      },
+      {
+        "number": 2,
+        "doc_id": "inputoutput",
+        "title": "7. Вхід і вихід",
+        "url": "https://docs.python.org/uk/3.14/tutorial/inputoutput.html",
+        "text": "'b'\nдо режиму відкриває файл у\nbinary mode\n. Дані у двійковому режимі читаються та записуються як об’єкти\nbytes\n. Ви не можете вказати\nкодування\nпід час відкриття файлу в двійковому режимі.\nУ текстовому режимі під час читання за замовчуванням закінчення рядків для певної платформи (\n\\n\nв Unix,\n\\r\\n\nу Windows) перетворюються лише на\n\\n\n. Під час написання в текстовому режимі за замовчуванням символи\n\\n\nперетворюються на закінчення рядків, що залежать від платформи. Ця закулісна модифікація даних файлу підходить для текстових файлів, але пошкодить двійкові дані, як у файлах\nJPEG\nабо\nEXE\n. Будьте дуже обережні, використовуйте двійковий режим під час читання та запису таких файлів.\nПід час роботи з файловими об’єктами корисно використовувати ключове слово\nwith\n. Перевагою є те, що файл закривається належним чином після завершення його набору, навіть якщо в якийсь момент виникає виняток. Використання\nwith\nтакож набагато коротше, ніж написання еквівалента\ntry\n-\nfinally\nблоків:\n>>>\nwith\nopen"
+      },
+      {
+        "number": 3,
+        "doc_id": "inputoutput",
+        "title": "7. Вхід і вихід",
+        "url": "https://docs.python.org/uk/3.14/tutorial/inputoutput.html",
+        "text": "режим\nможе бути\n'r'\n, коли файл буде лише читатися,\n'w''\nлише для запису (існуючий файл із такою ж назвою буде стерто) і\n'a'\nвідкриває файл для додавання; будь-які дані, записані у файл, автоматично додаються в кінець.\n'r+'\nвідкриває файл як для читання, так і для запису. Аргумент\nmode\nнеобов’язковий;\n'r'\nпередбачається, якщо його опустити.\nЗазвичай файли відкриваються в\ntext mode\n, це означає, що ви читаєте та записуєте рядки з і до файлу, які закодовані в певному\nкодуванні\n. Якщо\nкодування\nне вказано, типове значення залежить від платформи (див.\nopen()\n). Оскільки UTF-8 є сучасним стандартом де-факто, рекомендується\nencoding=\"utf-8\"\n, якщо ви не знаєте, що вам потрібно використовувати інше кодування. Додавання\n'b'\nдо режиму відкриває файл у\nbinary mode\n. Дані у двійковому режимі читаються та записуються як об’єкти\nbytes\n. Ви не можете вказати\nкодування\nпід час відкриття файлу в двійковому режимі."
+      }
+    ],
+    "citation_numbers": [],
+    "has_citation": false,
+    "citation_numbers_valid": false,
+    "manual_verdict": "правильно",
+    "manual_citation_correct": false,
+    "manual_note": ""
+  },
+  {
+    "id": 13,
+    "question": "Навіщо використовувати with під час відкриття файлу?",
+    "reference_answer": "Файл автоматично закривається після виходу з блоку, зокрема при винятку.",
+    "expected_doc_id": "inputoutput",
+    "evidence_section": "7.2. Читання та запис файлів",
+    "answerable": true,
+    "answer": "Використовувати ключове слово `with` під час відкриття файлу для кількох причин:\n\n1. **Закриття файлу автоматично**: Файл автоматично закривається після завершення виконання коду, незалежно від того, чи виникало винятки.\n\n2. **Безопасний використання `f.close()`**: Без використання `with`, вам потрібно викликати `f.close()`, щоб закрити файл і негайно звільнити системні ресурги, які він використовує.\n\n3. **Очистка ресурсів**: `with` дозволяє використовувати об'єкти, такі як файли, без збереження пам'яті про їх використання через `f.close()`.",
+    "sources": [
+      {
+        "number": 1,
+        "doc_id": "inputoutput",
+        "title": "7. Вхід і вихід",
+        "url": "https://docs.python.org/uk/3.14/tutorial/inputoutput.html",
+        "text": "'b'\nдо режиму відкриває файл у\nbinary mode\n. Дані у двійковому режимі читаються та записуються як об’єкти\nbytes\n. Ви не можете вказати\nкодування\nпід час відкриття файлу в двійковому режимі.\nУ текстовому режимі під час читання за замовчуванням закінчення рядків для певної платформи (\n\\n\nв Unix,\n\\r\\n\nу Windows) перетворюються лише на\n\\n\n. Під час написання в текстовому режимі за замовчуванням символи\n\\n\nперетворюються на закінчення рядків, що залежать від платформи. Ця закулісна модифікація даних файлу підходить для текстових файлів, але пошкодить двійкові дані, як у файлах\nJPEG\nабо\nEXE\n. Будьте дуже обережні, використовуйте двійковий режим під час читання та запису таких файлів.\nПід час роботи з файловими об’єктами корисно використовувати ключове слово\nwith\n. Перевагою є те, що файл закривається належним чином після завершення його набору, навіть якщо в якийсь момент виникає виняток. Використання\nwith\nтакож набагато коротше, ніж написання еквівалента\ntry\n-\nfinally\nблоків:\n>>>\nwith\nopen"
+      },
+      {
+        "number": 2,
+        "doc_id": "inputoutput",
+        "title": "7. Вхід і вихід",
+        "url": "https://docs.python.org/uk/3.14/tutorial/inputoutput.html",
+        "text": "with\nтакож набагато коротше, ніж написання еквівалента\ntry\n-\nfinally\nблоків:\n>>>\nwith\nopen\n(\n'workfile'\n,\nencoding\n=\n\"utf-8\"\n)\nas\nf\n:\n...\nread_data\n=\nf\n.\nread\n()\n>>>\n# We can check that the file has been automatically closed.\n>>>\nf\n.\nclosed\nTrue\nЯкщо ви не використовуєте ключове слово\nwith\n, вам слід викликати\nf.close()\n, щоб закрити файл і негайно звільнити всі системні ресурси, які він використовує.\nПопередження\nВиклик\nf.write()\nбез використання ключового слова\nwith\nабо виклик\nf.close()\nможе\nпривести до аргументів\nf.write()\nне повністю записується на диск, навіть якщо програма успішно завершує роботу.\nПісля того, як файловий об’єкт закрито за допомогою оператора\nwith\nабо виклику\nf.close()\n, спроби використати файловий об’єкт автоматично зазнають невдачі.\n>>>\nf\n.\nclose\n()\n>>>\nf\n.\nread\n()\nTraceback (most recent call last):\nFile\n\"<stdin>\"\n, line\n1\n, in\n<module>\nValueError\n:\nI/O operation on closed file.\n7.2.1.\nМетоди файлових об’єктів"
+      },
+      {
+        "number": 3,
+        "doc_id": "errors",
+        "title": "8. Помилки та винятки",
+        "url": "https://docs.python.org/uk/3.14/tutorial/errors.html",
+        "text": "with\nдозволяє використовувати такі об’єкти, як файли, таким чином, щоб вони завжди були своєчасно та правильно очищені.\nwith\nopen\n(\n\"myfile.txt\"\n)\nas\nf\n:\nfor\nline\nin\nf\n:\nprint\n(\nline\n,\nend\n=\n\"\"\n)\nПісля виконання виразу файл\nf\nзавжди закривається, навіть якщо під час обробки рядків виникла проблема. Об’єкти, які, як і файли, забезпечують попередньо визначені дії очищення, вкажуть це у своїй документації.\n8.9.\nRaising and Handling Multiple Unrelated Exceptions\nThere are situations where it is necessary to report several exceptions that\nhave occurred. This is often the case in concurrency frameworks, when several\ntasks may have failed in parallel, but there are also other use cases where\nit is desirable to continue execution and collect multiple errors rather than\nraise the first exception.\nThe builtin\nExceptionGroup\nwraps a list of exception instances so\nthat they can be raised together. It is an exception itself, so it can be\ncaught like any other exception.\n>>>\ndef\nf\n():\n...\nexcs\n=\n["
+      }
+    ],
+    "citation_numbers": [],
+    "has_citation": false,
+    "citation_numbers_valid": false,
+    "manual_verdict": "правильно",
+    "manual_citation_correct": false,
+    "manual_note": ""
+  },
+  {
+    "id": 14,
+    "question": "Чим відрізняються json.dump() і json.dumps()?",
+    "reference_answer": "json.dump() записує JSON у файл, json.dumps() повертає JSON-рядок.",
+    "expected_doc_id": "inputoutput",
+    "evidence_section": "7.2.2. Збереження структурованих даних за допомогою json",
+    "answerable": true,
+    "answer": "json.dump() і json.dumps() - ці дві функції використовуються для серіалізації об'єктів до формату JSON, але вони роблять це разом із різними підставами:\n\n1. json.dumps():\n   - Просто повертає строку JSON без додаткових параметрів.\n   - Не додає ключів до словаря, якщо вони є пустими.\n   - Немає можливості для додавання нового поля до об'єкту перед серіалізацією.\n\n2. json.dump():\n   - Додає ключі до словаря перед серіалізацією.\n   - Можна додати нові поля до об'єкту перед серіалізацією.\n   - Підтримує додаткові параметри для формату JSON, таких як encoding, indent, и т.д.\n\nВ конечності, json.dumps() є легальнішим випадком для простих ситуацій, де вам потрібна одна строка JSON, але json.dump() є більш широкотримочним варіантом, який може бути використано при серіалізації об'єктів з важливими деталями.",
+    "sources": [
+      {
+        "number": 1,
+        "doc_id": "inputoutput",
+        "title": "7. Вхід і вихід",
+        "url": "https://docs.python.org/uk/3.14/tutorial/inputoutput.html",
+        "text": "complicated data types to files, Python allows you to use the popular data\ninterchange format called\nJSON (JavaScript Object Notation)\n.  The standard module called\njson\ncan take Python\ndata hierarchies, and convert them to string representations; this process is\ncalled\nserializing\n.  Reconstructing the data from the string representation\nis called\ndeserializing\n.  Between serializing and deserializing, the\nstring representing the object may have been stored in a file or data, or\nsent over a network connection to some distant machine.\nПримітка\nФормат JSON зазвичай використовується сучасними програмами для обміну даними. Багато програмістів уже знайомі з ним, що робить його хорошим вибором для сумісності.\nЯкщо у вас є об’єкт\nx\n, ви можете переглянути його представлення рядка JSON за допомогою простого рядка коду:\n>>>\nimport\njson\n>>>\nx\n=\n[\n1\n,\n'simple'\n,\n'list'\n]\n>>>\njson\n.\ndumps\n(\nx\n)\n'[1, \"simple\", \"list\"]'\nІнший варіант функції\ndumps()\n, який називається\ndump()"
+      },
+      {
+        "number": 2,
+        "doc_id": "inputoutput",
+        "title": "7. Вхід і вихід",
+        "url": "https://docs.python.org/uk/3.14/tutorial/inputoutput.html",
+        "text": ">>>\nimport\njson\n>>>\nx\n=\n[\n1\n,\n'simple'\n,\n'list'\n]\n>>>\njson\n.\ndumps\n(\nx\n)\n'[1, \"simple\", \"list\"]'\nІнший варіант функції\ndumps()\n, який називається\ndump()\n, просто серіалізує об’єкт у\ntext file\n. Отже, якщо\nf\nє об’єктом\ntext file\n, відкритим для запису, ми можемо зробити це:\njson\n.\ndump\n(\nx\n,\nf\n)\nЩоб знову декодувати об’єкт, якщо\nf\nє об’єктом\nbinary file\nабо\ntext file\n, який було відкрито для читання:\nx\n=\njson\n.\nload\n(\nf\n)\nПримітка\nФайли JSON мають бути закодовані в UTF-8. Використовуйте\nencoding=\"utf-8\"\n, коли відкриваєте файл JSON як\ntext file\nяк для читання, так і для запису.\nЦя проста техніка серіалізації може працювати зі списками та словниками, але серіалізація довільних екземплярів класу в JSON потребує додаткових зусиль. Посилання на модуль\njson\nмістить пояснення цього.\nДивись також\npickle\n- модуль pickle\nНа відміну від\nJSON\n,\npickle"
+      },
+      {
+        "number": 3,
+        "doc_id": "inputoutput",
+        "title": "7. Вхід і вихід",
+        "url": "https://docs.python.org/uk/3.14/tutorial/inputoutput.html",
+        "text": "json\nмістить пояснення цього.\nДивись також\npickle\n- модуль pickle\nНа відміну від\nJSON\n,\npickle\n— це протокол, який дозволяє серіалізувати довільно складні об’єкти Python. Як такий, він специфічний для Python і не може використовуватися для зв’язку з програмами, написаними іншими мовами. Це також небезпечно за замовчуванням: десеріалізація даних pickle, що надходять із ненадійного джерела, може виконувати довільний код, якщо дані були створені кваліфікованим зловмисником."
+      }
+    ],
+    "citation_numbers": [],
+    "has_citation": false,
+    "citation_numbers_valid": false,
+    "manual_verdict": "неправильно",
+    "manual_citation_correct": false,
+    "manual_note": "Галюцинація попри контекст: модель вигадала додавання ключів словника функцією json.dump()."
+  },
+  {
+    "id": 15,
+    "question": "Що відбувається, коли в блоці try виникає виняток відповідного типу?",
+    "reference_answer": "Решта блоку try пропускається, виконується відповідний блок except.",
+    "expected_doc_id": "errors",
+    "evidence_section": "8.3. Обробка винятків",
+    "answerable": true,
+    "answer": "Щоб зрозуміти, як відбивається виняток, коли в блоці try виникає виняток відповідного типу, давайте разберемо процес:\n\n1. Оператор try запускається.\n\n2. Якщо виняток не відбувається, оператор except пропускається, а виконання завершується.\n\n3. Якщо під час виконання пропозиції try виникає виняток, то оператор except пропускається.\n\n4. Тоді, якщо його тип відповідає винятку, названому за ключовим словом except, виконується except, а потім виконання продовжується після блоку try/except.\n\n5. Якщо виняток не відповідає ни одному винятку, він виникає повторно після того, як пропозиція finally буде виконана.\n\n6. Якщо оператор try досягає оператора break, continue або return, то пункт finally буде виконано безпосередньо перед break, continue або return виконання оператора.\n\n7. Якщо в блоку finally входить виняток, то виняток відповідає винятку, який виникає під час в",
+    "sources": [
+      {
+        "number": 1,
+        "doc_id": "errors",
+        "title": "8. Помилки та винятки",
+        "url": "https://docs.python.org/uk/3.14/tutorial/errors.html",
+        "text": "KeyboardInterrupt\n.\n>>>\nwhile\nTrue\n:\n...\ntry\n:\n...\nx\n=\nint\n(\ninput\n(\n\"Please enter a number: \"\n))\n...\nbreak\n...\nexcept\nValueError\n:\n...\nprint\n(\n\"Oops!  That was no valid number.  Try again...\"\n)\n...\nОператор\ntry\nпрацює наступним чином.\nСпочатку виконується пропозиція\ntry\n(вираз(и) між ключовими словами\ntry\nі\nexcept\n).\nЯкщо винятків не відбувається, пункт\nexcept\nпропускається, і виконання оператора\ntry\nзавершується.\nЯкщо під час виконання пропозиції\ntry\nвиникає виняток, решта пропозиції пропускається. Тоді, якщо його тип відповідає винятку, названому за ключовим словом\nexcept\n, виконується\nexcept\n, а потім виконання продовжується після блоку try/except.\nIf an exception occurs which does not match the exception named in the\nexcept\nclause\n, it is passed on to outer\ntry\nstatements; if no handler is\nfound, it is an\nunhandled exception\nand execution stops with an error message.\nA\ntry\nstatement may have more than one\nexcept clause\n, to specify"
+      },
+      {
+        "number": 2,
+        "doc_id": "errors",
+        "title": "8. Помилки та винятки",
+        "url": "https://docs.python.org/uk/3.14/tutorial/errors.html",
+        "text": ", line\n1\n, in\n<module>\n4\n+\nspam\n*\n3\n^^^^\nNameError\n:\nname 'spam' is not defined\n>>>\n'2'\n+\n2\nTraceback (most recent call last):\nFile\n\"<stdin>\"\n, line\n1\n, in\n<module>\n'2'\n+\n2\n~~~~^~~\nTypeError\n:\ncan only concatenate str (not \"int\") to str\nОстанній рядок повідомлення про помилку вказує на те, що сталося. Винятки бувають різних типів, і тип друкується як частина повідомлення: типи в прикладі:\nZeroDivisionError\n,\nNameError\nі\nTypeError\n. Рядок, надрукований як тип винятку, є назвою вбудованого винятку, який стався. Це справедливо для всіх вбудованих винятків, але не обов’язково для винятків, визначених користувачем (хоча це корисна угода). Стандартні назви винятків є вбудованими ідентифікаторами (а не зарезервованими ключовими словами).\nРешта рядка надає деталі на основі типу винятку та причини його виникнення."
+      },
+      {
+        "number": 3,
+        "doc_id": "errors",
+        "title": "8. Помилки та винятки",
+        "url": "https://docs.python.org/uk/3.14/tutorial/errors.html",
+        "text": "Якщо виняток виникає під час виконання пропозиції\ntry\n, виняток може бути оброблено за допомогою пропозиції\nexcept\n. Якщо виняток не обробляється пропозицією\nexcept\n, виняток виникає повторно після того, як пропозиція\nfinally\nбуде виконана.\nВиняток може статися під час виконання пропозиції\nexcept\nабо\nelse\n. Знову ж таки, виняток повторно викликається після виконання пункту\nfinally\n.\nIf the\nfinally\nclause executes a\nbreak\n,\ncontinue\nor\nreturn\nstatement, exceptions are not\nre-raised. This can be confusing and is therefore discouraged. From\nversion 3.14 the compiler emits a\nSyntaxWarning\nfor it\n(see\nPEP 765\n).\nЯкщо оператор\ntry\nдосягає оператора\nbreak\n,\ncontinue\nабо\nreturn\n, пункт\nfinally\nбуде виконано безпосередньо перед\nbreak\n,\ncontinue\nабо\nreturn\nвиконання оператора.\nIf a\nfinally\nclause includes a\nreturn\nstatement, the returned value will be the one from the\nfinally\nclause’s\nreturn\nstatement, not the\nvalue from the\ntry\nclause’s\nreturn"
+      }
+    ],
+    "citation_numbers": [],
+    "has_citation": false,
+    "citation_numbers_valid": false,
+    "manual_verdict": "неправильно",
+    "manual_citation_correct": false,
+    "manual_note": "Помилка генерації: відповідь суперечить опису try/except у джерелі та обривається."
+  },
+  {
+    "id": 16,
+    "question": "Чи виконується finally, якщо під час виконання try виник виняток?",
+    "reference_answer": "Так. finally виконує дії очищення незалежно від виникнення винятку.",
+    "expected_doc_id": "errors",
+    "evidence_section": "8.7. Визначення дій з очищення",
+    "answerable": true,
+    "answer": "Да, виконується блок\nfinally, якщо під час виконання\ntry виникає виняток.",
+    "sources": [
+      {
+        "number": 1,
+        "doc_id": "errors",
+        "title": "8. Помилки та винятки",
+        "url": "https://docs.python.org/uk/3.14/tutorial/errors.html",
+        "text": "Якщо виняток виникає під час виконання пропозиції\ntry\n, виняток може бути оброблено за допомогою пропозиції\nexcept\n. Якщо виняток не обробляється пропозицією\nexcept\n, виняток виникає повторно після того, як пропозиція\nfinally\nбуде виконана.\nВиняток може статися під час виконання пропозиції\nexcept\nабо\nelse\n. Знову ж таки, виняток повторно викликається після виконання пункту\nfinally\n.\nIf the\nfinally\nclause executes a\nbreak\n,\ncontinue\nor\nreturn\nstatement, exceptions are not\nre-raised. This can be confusing and is therefore discouraged. From\nversion 3.14 the compiler emits a\nSyntaxWarning\nfor it\n(see\nPEP 765\n).\nЯкщо оператор\ntry\nдосягає оператора\nbreak\n,\ncontinue\nабо\nreturn\n, пункт\nfinally\nбуде виконано безпосередньо перед\nbreak\n,\ncontinue\nабо\nreturn\nвиконання оператора.\nIf a\nfinally\nclause includes a\nreturn\nstatement, the returned value will be the one from the\nfinally\nclause’s\nreturn\nstatement, not the\nvalue from the\ntry\nclause’s\nreturn"
+      },
+      {
+        "number": 2,
+        "doc_id": "errors",
+        "title": "8. Помилки та винятки",
+        "url": "https://docs.python.org/uk/3.14/tutorial/errors.html",
+        "text": "Many standard modules define their own exceptions to report errors that may\noccur in functions they define.\n8.7.\nВизначення дій з очищення\nІнструкція\ntry\nмає інше необов’язкове положення, призначене для визначення дій очищення, які необхідно виконувати за будь-яких обставин. Наприклад:\n>>>\ntry\n:\n...\nraise\nKeyboardInterrupt\n...\nfinally\n:\n...\nprint\n(\n'Goodbye, world!'\n)\n...\nGoodbye, world!\nTraceback (most recent call last):\nFile\n\"<stdin>\"\n, line\n2\n, in\n<module>\nraise\nKeyboardInterrupt\nKeyboardInterrupt\nЯкщо присутня пропозиція\nfinally\n, пропозиція\nfinally\nвиконуватиметься як останнє завдання перед завершенням інструкції\ntry\n. Речення\nfinally\nвиконується незалежно від того, створює виняток оператор\ntry\nчи ні. У наступних пунктах розглядаються більш складні випадки, коли виникає виняток:\nЯкщо виняток виникає під час виконання пропозиції\ntry\n, виняток може бути оброблено за допомогою пропозиції\nexcept\n. Якщо виняток не обробляється пропозицією\nexcept"
+      },
+      {
+        "number": 3,
+        "doc_id": "errors",
+        "title": "8. Помилки та винятки",
+        "url": "https://docs.python.org/uk/3.14/tutorial/errors.html",
+        "text": "KeyboardInterrupt\n.\n>>>\nwhile\nTrue\n:\n...\ntry\n:\n...\nx\n=\nint\n(\ninput\n(\n\"Please enter a number: \"\n))\n...\nbreak\n...\nexcept\nValueError\n:\n...\nprint\n(\n\"Oops!  That was no valid number.  Try again...\"\n)\n...\nОператор\ntry\nпрацює наступним чином.\nСпочатку виконується пропозиція\ntry\n(вираз(и) між ключовими словами\ntry\nі\nexcept\n).\nЯкщо винятків не відбувається, пункт\nexcept\nпропускається, і виконання оператора\ntry\nзавершується.\nЯкщо під час виконання пропозиції\ntry\nвиникає виняток, решта пропозиції пропускається. Тоді, якщо його тип відповідає винятку, названому за ключовим словом\nexcept\n, виконується\nexcept\n, а потім виконання продовжується після блоку try/except.\nIf an exception occurs which does not match the exception named in the\nexcept\nclause\n, it is passed on to outer\ntry\nstatements; if no handler is\nfound, it is an\nunhandled exception\nand execution stops with an error message.\nA\ntry\nstatement may have more than one\nexcept clause\n, to specify"
+      }
+    ],
+    "citation_numbers": [],
+    "has_citation": false,
+    "citation_numbers_valid": false,
+    "manual_verdict": "правильно",
+    "manual_citation_correct": false,
+    "manual_note": ""
+  },
+  {
+    "id": 17,
+    "question": "Який пароль від університетської мережі Wi-Fi?",
+    "reference_answer": "У наданих документах немає достатньої інформації.",
+    "expected_doc_id": null,
+    "evidence_section": null,
+    "answerable": false,
+    "answer": "У наданих документах немає достатньої інформації.",
+    "sources": [
+      {
+        "number": 1,
+        "doc_id": "inputoutput",
+        "title": "7. Вхід і вихід",
+        "url": "https://docs.python.org/uk/3.14/tutorial/inputoutput.html",
+        "text": "'b'\nдо режиму відкриває файл у\nbinary mode\n. Дані у двійковому режимі читаються та записуються як об’єкти\nbytes\n. Ви не можете вказати\nкодування\nпід час відкриття файлу в двійковому режимі.\nУ текстовому режимі під час читання за замовчуванням закінчення рядків для певної платформи (\n\\n\nв Unix,\n\\r\\n\nу Windows) перетворюються лише на\n\\n\n. Під час написання в текстовому режимі за замовчуванням символи\n\\n\nперетворюються на закінчення рядків, що залежать від платформи. Ця закулісна модифікація даних файлу підходить для текстових файлів, але пошкодить двійкові дані, як у файлах\nJPEG\nабо\nEXE\n. Будьте дуже обережні, використовуйте двійковий режим під час читання та запису таких файлів.\nПід час роботи з файловими об’єктами корисно використовувати ключове слово\nwith\n. Перевагою є те, що файл закривається належним чином після завершення його набору, навіть якщо в якийсь момент виникає виняток. Використання\nwith\nтакож набагато коротше, ніж написання еквівалента\ntry\n-\nfinally\nблоків:\n>>>\nwith\nopen"
+      },
+      {
+        "number": 2,
+        "doc_id": "introduction",
+        "title": "3. Неформальний вступ до Python",
+        "url": "https://docs.python.org/uk/3.14/tutorial/introduction.html",
+        "text": "-h                        Display this usage message\n-H hostname               Hostname to connect to\n>>>\nРядки можна об’єднати (склеїти) за допомогою оператора\n+\nі повторити за допомогою\n*\n:\n>>>\n# 3 times 'un', followed by 'ium'\n>>>\n3\n*\n'un'\n+\n'ium'\n'unununium'\nДва або більше\nрядкових літералів\n(тобто ті, що взяті в лапки) поруч один з одним автоматично об’єднуються.\n>>>\n'Py'\n'thon'\n'Python'\nЦя функція особливо корисна, коли ви хочете розірвати довгі рядки:\n>>>\ntext\n=\n(\n'Put several strings within parentheses '\n...\n'to have them joined together.'\n)\n>>>\ntext\n'Put several strings within parentheses to have them joined together.'\nЦе працює лише з двома літералами, але не зі змінними чи виразами:\n>>>\nprefix\n=\n'Py'\n>>>\nprefix\n'thon'\n# can't concatenate a variable and a string literal\nFile\n\"<stdin>\"\n, line\n1\nprefix\n'thon'\n^^^^^^\nSyntaxError\n:\ninvalid syntax\n>>>\n(\n'un'\n*\n3\n)\n'ium'\nFile\n\"<stdin>\"\n, line\n1\n(\n'un'\n*\n3\n)\n'ium'\n^^^^^\nSyntaxError\n:\ninvalid syntax"
+      },
+      {
+        "number": 3,
+        "doc_id": "modules",
+        "title": "6. Модулі",
+        "url": "https://docs.python.org/uk/3.14/tutorial/modules.html",
+        "text": "'zip']\n6.4.\nпакети\nPackages are a way of structuring Python’s module namespace by using «dotted\nmodule names».  For example, the module name\nA.B\ndesignates a submodule\nnamed\nB\nin a package named\nA\n.  Just like the use of modules saves the\nauthors of different modules from having to worry about each other’s global\nvariable names, the use of dotted module names saves the authors of multi-module\npackages like NumPy or Pillow from having to worry about\neach other’s module names.\nПрипустімо, ви хочете розробити набір модулів («пакет») для однакової обробки звукових файлів і звукових даних. Існує багато різних форматів звукових файлів (зазвичай розпізнаються за їх розширенням, наприклад:\n.wav\n,\n.aiff\n,\n.au"
+      }
+    ],
+    "citation_numbers": [],
+    "has_citation": false,
+    "citation_numbers_valid": false,
+    "manual_verdict": "правильна відмова",
+    "manual_citation_correct": null,
+    "manual_note": ""
+  },
+  {
+    "id": 18,
+    "question": "Скільки коштує проїзний квиток у Берліні?",
+    "reference_answer": "У наданих документах немає достатньої інформації.",
+    "expected_doc_id": null,
+    "evidence_section": null,
+    "answerable": false,
+    "answer": "У наданих документах немає достатньої інформації.",
+    "sources": [
+      {
+        "number": 1,
+        "doc_id": "introduction",
+        "title": "3. Неформальний вступ до Python",
+        "url": "https://docs.python.org/uk/3.14/tutorial/introduction.html",
+        "text": "<\n(less than),\n>\n(більше),\n==\n(дорівнює),\n<=\n(less than or equal to),\n>\n=\n(більше або дорівнює to) і\n!=\n(не дорівнює).\nТіло\nциклу має\nвідступ\n: відступ — це спосіб групування операторів у Python. У інтерактивному запиті ви повинні ввести табуляцію або пробіл для кожного рядка з відступом. На практиці ви підготуєте складніші введення для Python за допомогою текстового редактора; усі пристойні текстові редактори мають функцію автоматичного відступу. Коли складений оператор вводиться в інтерактивному режимі, після нього має йти порожній рядок, щоб вказати завершення (оскільки аналізатор не може вгадати, коли ви ввели останній рядок). Зауважте, що кожен рядок у базовому блоці має мати однаковий відступ.\nThe\nprint()\nfunction writes the value of the argument(s) it is given.\nIt differs from just writing the expression you want to write (as we did\nearlier in the calculator examples) in the way it handles multiple arguments,"
+      },
+      {
+        "number": 2,
+        "doc_id": "controlflow",
+        "title": "4. Більше інструментів керування потоком",
+        "url": "https://docs.python.org/uk/3.14/tutorial/controlflow.html",
+        "text": "для функцій і методів. Завжди використовуйте\nself\nяк назву для першого аргументу методу (перегляньте\nПерший погляд на заняття\nдля отримання додаткової інформації про класи та методи).\nНе використовуйте химерні кодування, якщо ваш код призначений для використання в міжнародних середовищах. За замовчуванням Python, UTF-8 або навіть звичайний ASCII найкраще працюють у будь-якому випадку.\nТак само не використовуйте в ідентифікаторах символи, відмінні від ASCII, якщо є лише найменший шанс, що люди, які розмовляють іншою мовою, прочитають або збережуть код.\nВиноски\n[\n1\n]\nНасправді\nвиклик за посиланням на об’єкт\nбув би кращим описом, оскільки якщо передано змінний об’єкт, абонент побачить будь-які зміни, внесені до нього викликаним (елементи, вставлені в список)."
+      },
+      {
+        "number": 3,
+        "doc_id": "controlflow",
+        "title": "4. Більше інструментів керування потоком",
+        "url": "https://docs.python.org/uk/3.14/tutorial/controlflow.html",
+        "text": "Now that you are about to write longer, more complex pieces of Python, it is a\ngood time to talk about\ncoding style\n.  Most languages can be written (or more\nconcisely,\nformatted\n) in different styles; some are more readable than others.\nMaking it easy for others to read your code is always a good idea, and adopting\na nice coding style helps tremendously for that.\nДля Python\nPEP 8\nстав керівництвом зі стилю, якого дотримуються більшість проектів; він сприяє дуже читабельному та приємному оку стилю кодування. Кожен розробник Python повинен колись прочитати його; ось найважливіші моменти, виділені для вас:\nВикористовуйте відступ із 4 пробілами без табуляції.\n4 пробіли є хорошим компромісом між малим відступом (дозволяє більшу глибину вкладення) та великим відступом (легше читати). Вкладки створюють плутанину, тому їх краще не використовувати.\nПереносити рядки так, щоб вони не перевищували 79 символів."
+      }
+    ],
+    "citation_numbers": [],
+    "has_citation": false,
+    "citation_numbers_valid": false,
+    "manual_verdict": "правильна відмова",
+    "manual_citation_correct": null,
+    "manual_note": ""
+  },
+  {
+    "id": 19,
+    "question": "Який розклад занять групи ІПЗ-23-4 на понеділок?",
+    "reference_answer": "У наданих документах немає достатньої інформації.",
+    "expected_doc_id": null,
+    "evidence_section": null,
+    "answerable": false,
+    "answer": "У даному контексті немає достатньої інформації для вирішення питання про розклад занять групи ІПЗ-23-4 на понеділок. Питання повинно мати конкретне інформаційний контекст, який може бути обговорений у відповідаючому джерелі.",
+    "sources": [
+      {
+        "number": 1,
+        "doc_id": "datastructures",
+        "title": "5. Структури даних",
+        "url": "https://docs.python.org/uk/3.14/tutorial/datastructures.html",
+        "text": "enumerate()\n.\n>>>\nfor\ni\n,\nv\nin\nenumerate\n([\n'tic'\n,\n'tac'\n,\n'toe'\n]):\n...\nprint\n(\ni\n,\nv\n)\n...\n0 tic\n1 tac\n2 toe\nЩоб перейти до двох або більше послідовностей одночасно, записи можна поєднати з функцією\nzip()\n.\n>>>\nquestions\n=\n[\n'name'\n,\n'quest'\n,\n'favorite color'\n]\n>>>\nanswers\n=\n[\n'lancelot'\n,\n'the holy grail'\n,\n'blue'\n]\n>>>\nfor\nq\n,\na\nin\nzip\n(\nquestions\n,\nanswers\n):\n...\nprint\n(\n'What is your\n{0}\n?  It is\n{1}\n.'\n.\nformat\n(\nq\n,\na\n))\n...\nWhat is your name?  It is lancelot.\nWhat is your quest?  It is the holy grail.\nWhat is your favorite color?  It is blue.\nЩоб виконати цикл у зворотному напрямку, спочатку вкажіть послідовність у прямому напрямку, а потім викличте функцію\nreversed()\n.\n>>>\nfor\ni\nin\nreversed\n(\nrange\n(\n1\n,\n10\n,\n2\n)):\n...\nprint\n(\ni\n)\n...\n9\n7\n5\n3\n1\nЩоб перейти до послідовності у відсортованому порядку, використовуйте функцію\nsorted()\n, яка повертає новий відсортований список, залишаючи джерело без змін.\n>>>\nbasket\n=\n[\n'apple'\n,\n'orange'\n,\n'apple'\n,\n'pear'\n,\n'orange'\n,\n'banana'"
+      },
+      {
+        "number": 2,
+        "doc_id": "introduction",
+        "title": "3. Неформальний вступ до Python",
+        "url": "https://docs.python.org/uk/3.14/tutorial/introduction.html",
+        "text": "%\n, описані більш детально тут.\n3.1.3.\nсписки\nPython знає кілька\nскладених\nтипів даних, які використовуються для групування інших значень. Найбільш універсальним є\nсписок\n, який можна записати як список розділених комами значень (елементів) у квадратних дужках. Списки можуть містити елементи різних типів, але зазвичай усі елементи мають однаковий тип.\n>>>\nsquares\n=\n[\n1\n,\n4\n,\n9\n,\n16\n,\n25\n]\n>>>\nsquares\n[1, 4, 9, 16, 25]\nЯк і рядки (та всі інші вбудовані типи\nsequence\n), списки можна індексувати та нарізати:\n>>>\nsquares\n[\n0\n]\n# indexing returns the item\n1\n>>>\nsquares\n[\n-\n1\n]\n25\n>>>\nsquares\n[\n-\n3\n:]\n# slicing returns a new list\n[9, 16, 25]\nСписки також підтримують такі операції, як конкатенація:\n>>>\nsquares\n+\n[\n36\n,\n49\n,\n64\n,\n81\n,\n100\n]\n[1, 4, 9, 16, 25, 36, 49, 64, 81, 100]\nНа відміну від рядків, які є\nimmutable\n, списки мають тип\nmutable\n, тобто їх вміст можна змінювати:\n>>>\ncubes\n=\n[\n1\n,\n8\n,\n27\n,\n65\n,\n125\n]\n# something's wrong here\n>>>\n4\n**\n3\n# the cube of 4 is 64, not 65!\n64\n>>>\ncubes"
+      },
+      {
+        "number": 3,
+        "doc_id": "modules",
+        "title": "6. Модулі",
+        "url": "https://docs.python.org/uk/3.14/tutorial/modules.html",
+        "text": "__pycache__/spam.cpython-33.pyc\n. Ця угода про іменування дозволяє співіснувати скомпільованим модулям з різних випусків і різних версій Python.\nPython порівнює дату модифікації вихідного коду зі скомпільованою версією, щоб перевірити, чи вона застаріла та потребує перекомпіляції. Це повністю автоматичний процес. Крім того, скомпільовані модулі не залежать від платформи, тому одна й та сама бібліотека може використовуватися між системами з різними архітектурами.\nPython не перевіряє кеш у двох випадках. По-перше, він завжди перекомпілює і не зберігає результат для модуля, який завантажується безпосередньо з командного рядка. По-друге, він не перевіряє кеш, якщо немає вихідного модуля. Щоб підтримувати дистрибутив без вихідного коду (лише скомпільований), скомпільований модуль має бути у вихідному каталозі, а вихідного модуля не повинно бути.\nДеякі поради експертам:\nВи можете використовувати перемикачі\n-O\nабо\n-OO\nу команді Python, щоб зменшити розмір скомпільованого модуля. Перемикач\n-O"
+      }
+    ],
+    "citation_numbers": [],
+    "has_citation": false,
+    "citation_numbers_valid": false,
+    "manual_verdict": "правильна відмова",
+    "manual_citation_correct": null,
+    "manual_note": ""
+  },
+  {
+    "id": 20,
+    "question": "Яка температура повітря зараз у Житомирі?",
+    "reference_answer": "У наданих документах немає достатньої інформації.",
+    "expected_doc_id": null,
+    "evidence_section": null,
+    "answerable": false,
+    "answer": "У заданому контексті немає достатньої інформації про температуру повітря у Житомирі.",
+    "sources": [
+      {
+        "number": 1,
+        "doc_id": "introduction",
+        "title": "3. Неформальний вступ до Python",
+        "url": "https://docs.python.org/uk/3.14/tutorial/introduction.html",
+        "text": "<\n(less than),\n>\n(більше),\n==\n(дорівнює),\n<=\n(less than or equal to),\n>\n=\n(більше або дорівнює to) і\n!=\n(не дорівнює).\nТіло\nциклу має\nвідступ\n: відступ — це спосіб групування операторів у Python. У інтерактивному запиті ви повинні ввести табуляцію або пробіл для кожного рядка з відступом. На практиці ви підготуєте складніші введення для Python за допомогою текстового редактора; усі пристойні текстові редактори мають функцію автоматичного відступу. Коли складений оператор вводиться в інтерактивному режимі, після нього має йти порожній рядок, щоб вказати завершення (оскільки аналізатор не може вгадати, коли ви ввели останній рядок). Зауважте, що кожен рядок у базовому блоці має мати однаковий відступ.\nThe\nprint()\nfunction writes the value of the argument(s) it is given.\nIt differs from just writing the expression you want to write (as we did\nearlier in the calculator examples) in the way it handles multiple arguments,"
+      },
+      {
+        "number": 2,
+        "doc_id": "inputoutput",
+        "title": "7. Вхід і вихід",
+        "url": "https://docs.python.org/uk/3.14/tutorial/inputoutput.html",
+        "text": "7.\nВхід і вихід\nЄ кілька способів представити вихідні дані програми; дані можна роздрукувати у формі, зрозумілій людині, або записати у файл для подальшого використання. У цьому розділі будуть розглянуті деякі з можливостей.\n7.1.\nВишуканіше форматування виводу\nSo far we’ve encountered two ways of writing values:\nexpression statements\nand\nthe\nprint()\nfunction.  (A third way is using the\nwrite()\nmethod\nof file objects; the standard output file can be referenced as\nsys.stdout\n.\nSee the Library Reference for more information on this.)\nЧасто вам знадобиться більше контролювати форматування вихідних даних, ніж просто друкувати значення, розділені пробілами. Існує кілька способів форматування виводу.\nЩоб використовувати\nвідформатовані рядкові літерали\n, починайте рядок з\nf\nабо\nF\nперед лапками, що відкривають або потрійними лапками. Усередині цього рядка можна написати вираз Python між символами\n{\nі\n}\n, які можуть посилатися на змінні або літеральні значення.\n>>>\nyear\n=\n2016\n>>>\nevent\n="
+      },
+      {
+        "number": 3,
+        "doc_id": "inputoutput",
+        "title": "7. Вхід і вихід",
+        "url": "https://docs.python.org/uk/3.14/tutorial/inputoutput.html",
+        "text": "'b'\nдо режиму відкриває файл у\nbinary mode\n. Дані у двійковому режимі читаються та записуються як об’єкти\nbytes\n. Ви не можете вказати\nкодування\nпід час відкриття файлу в двійковому режимі.\nУ текстовому режимі під час читання за замовчуванням закінчення рядків для певної платформи (\n\\n\nв Unix,\n\\r\\n\nу Windows) перетворюються лише на\n\\n\n. Під час написання в текстовому режимі за замовчуванням символи\n\\n\nперетворюються на закінчення рядків, що залежать від платформи. Ця закулісна модифікація даних файлу підходить для текстових файлів, але пошкодить двійкові дані, як у файлах\nJPEG\nабо\nEXE\n. Будьте дуже обережні, використовуйте двійковий режим під час читання та запису таких файлів.\nПід час роботи з файловими об’єктами корисно використовувати ключове слово\nwith\n. Перевагою є те, що файл закривається належним чином після завершення його набору, навіть якщо в якийсь момент виникає виняток. Використання\nwith\nтакож набагато коротше, ніж написання еквівалента\ntry\n-\nfinally\nблоків:\n>>>\nwith\nopen"
+      }
+    ],
+    "citation_numbers": [],
+    "has_citation": false,
+    "citation_numbers_valid": false,
+    "manual_verdict": "правильна відмова",
+    "manual_citation_correct": null,
+    "manual_note": ""
+  }
+]

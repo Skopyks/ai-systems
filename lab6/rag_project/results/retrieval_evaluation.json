@@ -1,0 +1,134 @@
+[
+  {
+    "питання":"Як отримати остачу від ділення?",
+    "очікуваний_документ":"introduction",
+    "знайдені_документи":[
+      "datastructures",
+      "datastructures",
+      "introduction"
+    ],
+    "hit@3":true,
+    "reciprocal_rank@3":0.3333333333
+  },
+  {
+    "питання":"Як отримати зріз рядка?",
+    "очікуваний_документ":"introduction",
+    "знайдені_документи":[
+      "inputoutput",
+      "inputoutput",
+      "errors"
+    ],
+    "hit@3":false,
+    "reciprocal_rank@3":0.0
+  },
+  {
+    "питання":"Як працює цикл for у Python?",
+    "очікуваний_документ":"controlflow",
+    "знайдені_документи":[
+      "introduction",
+      "controlflow",
+      "datastructures"
+    ],
+    "hit@3":true,
+    "reciprocal_rank@3":0.5
+  },
+  {
+    "питання":"Як визначити функцію з аргументами за замовчуванням?",
+    "очікуваний_документ":"controlflow",
+    "знайдені_документи":[
+      "controlflow",
+      "controlflow",
+      "controlflow"
+    ],
+    "hit@3":true,
+    "reciprocal_rank@3":1.0
+  },
+  {
+    "питання":"Як використовувати список як стек?",
+    "очікуваний_документ":"datastructures",
+    "знайдені_документи":[
+      "controlflow",
+      "controlflow",
+      "datastructures"
+    ],
+    "hit@3":true,
+    "reciprocal_rank@3":0.3333333333
+  },
+  {
+    "питання":"Як створити словник у Python?",
+    "очікуваний_документ":"datastructures",
+    "знайдені_документи":[
+      "introduction",
+      "inputoutput",
+      "introduction"
+    ],
+    "hit@3":false,
+    "reciprocal_rank@3":0.0
+  },
+  {
+    "питання":"Що таке модуль у Python?",
+    "очікуваний_документ":"modules",
+    "знайдені_документи":[
+      "modules",
+      "modules",
+      "modules"
+    ],
+    "hit@3":true,
+    "reciprocal_rank@3":1.0
+  },
+  {
+    "питання":"Для чого потрібна змінна __name__?",
+    "очікуваний_документ":"modules",
+    "знайдені_документи":[
+      "introduction",
+      "controlflow",
+      "modules"
+    ],
+    "hit@3":true,
+    "reciprocal_rank@3":0.3333333333
+  },
+  {
+    "питання":"Як прочитати вміст файлу?",
+    "очікуваний_документ":"inputoutput",
+    "знайдені_документи":[
+      "inputoutput",
+      "inputoutput",
+      "inputoutput"
+    ],
+    "hit@3":true,
+    "reciprocal_rank@3":1.0
+  },
+  {
+    "питання":"Як зберегти дані у форматі JSON?",
+    "очікуваний_документ":"inputoutput",
+    "знайдені_документи":[
+      "inputoutput",
+      "inputoutput",
+      "inputoutput"
+    ],
+    "hit@3":true,
+    "reciprocal_rank@3":1.0
+  },
+  {
+    "питання":"Як обробити виняток через try та except?",
+    "очікуваний_документ":"errors",
+    "знайдені_документи":[
+      "errors",
+      "errors",
+      "errors"
+    ],
+    "hit@3":true,
+    "reciprocal_rank@3":1.0
+  },
+  {
+    "питання":"Для чого потрібен блок finally?",
+    "очікуваний_документ":"errors",
+    "знайдені_документи":[
+      "errors",
+      "errors",
+      "errors"
+    ],
+    "hit@3":true,
+    "reciprocal_rank@3":1.0
+  }
+]

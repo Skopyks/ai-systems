@@ -1,0 +1,450 @@
+[
+  {
+    "method":"Семантичний",
+    "question_id":1,
+    "question":"Який оператор повертає остачу від ділення?",
+    "expected_doc_id":"introduction",
+    "found_doc_ids":[
+      "introduction",
+      "controlflow",
+      "introduction"
+    ],
+    "hit@1":true,
+    "hit@3":true,
+    "MRR@3":1.0
+  },
+  {
+    "method":"Семантичний",
+    "question_id":2,
+    "question":"Як отримати перші два символи рядка word?",
+    "expected_doc_id":"introduction",
+    "found_doc_ids":[
+      "introduction",
+      "controlflow",
+      "introduction"
+    ],
+    "hit@1":true,
+    "hit@3":true,
+    "MRR@3":1.0
+  },
+  {
+    "method":"Семантичний",
+    "question_id":3,
+    "question":"Чи можна змінити окремий символ рядка присвоєнням за індексом?",
+    "expected_doc_id":"introduction",
+    "found_doc_ids":[
+      "introduction",
+      "introduction",
+      "introduction"
+    ],
+    "hit@1":true,
+    "hit@3":true,
+    "MRR@3":1.0
+  },
+  {
+    "method":"Семантичний",
+    "question_id":4,
+    "question":"Які значення утворює range(3)?",
+    "expected_doc_id":"controlflow",
+    "found_doc_ids":[
+      "controlflow",
+      "controlflow",
+      "controlflow"
+    ],
+    "hit@1":true,
+    "hit@3":true,
+    "MRR@3":1.0
+  },
+  {
+    "method":"Семантичний",
+    "question_id":5,
+    "question":"Чим відрізняються break і continue?",
+    "expected_doc_id":"controlflow",
+    "found_doc_ids":[
+      "controlflow",
+      "errors",
+      "controlflow"
+    ],
+    "hit@1":true,
+    "hit@3":true,
+    "MRR@3":1.0
+  },
+  {
+    "method":"Семантичний",
+    "question_id":6,
+    "question":"Коли обчислюються значення аргументів функції за замовчуванням?",
+    "expected_doc_id":"controlflow",
+    "found_doc_ids":[
+      "controlflow",
+      "controlflow",
+      "controlflow"
+    ],
+    "hit@1":true,
+    "hit@3":true,
+    "MRR@3":1.0
+  },
+  {
+    "method":"Семантичний",
+    "question_id":7,
+    "question":"Які методи списку використовують для додавання й вилучення елемента зі стека?",
+    "expected_doc_id":"datastructures",
+    "found_doc_ids":[
+      "datastructures",
+      "datastructures",
+      "controlflow"
+    ],
+    "hit@1":true,
+    "hit@3":true,
+    "MRR@3":1.0
+  },
+  {
+    "method":"Семантичний",
+    "question_id":8,
+    "question":"Як створити порожній словник?",
+    "expected_doc_id":"datastructures",
+    "found_doc_ids":[
+      "datastructures",
+      "controlflow",
+      "controlflow"
+    ],
+    "hit@1":true,
+    "hit@3":true,
+    "MRR@3":1.0
+  },
+  {
+    "method":"Семантичний",
+    "question_id":9,
+    "question":"Як створити порожню множину?",
+    "expected_doc_id":"datastructures",
+    "found_doc_ids":[
+      "controlflow",
+      "datastructures",
+      "introduction"
+    ],
+    "hit@1":false,
+    "hit@3":true,
+    "MRR@3":0.5
+  },
+  {
+    "method":"Семантичний",
+    "question_id":10,
+    "question":"Що таке модуль у Python?",
+    "expected_doc_id":"modules",
+    "found_doc_ids":[
+      "modules",
+      "modules",
+      "modules"
+    ],
+    "hit@1":true,
+    "hit@3":true,
+    "MRR@3":1.0
+  },
+  {
+    "method":"Семантичний",
+    "question_id":11,
+    "question":"Яке значення має __name__, коли модуль запускають як головну програму?",
+    "expected_doc_id":"modules",
+    "found_doc_ids":[
+      "modules",
+      "modules",
+      "modules"
+    ],
+    "hit@1":true,
+    "hit@3":true,
+    "MRR@3":1.0
+  },
+  {
+    "method":"Семантичний",
+    "question_id":12,
+    "question":"Який метод читає весь вміст відкритого текстового файлу?",
+    "expected_doc_id":"inputoutput",
+    "found_doc_ids":[
+      "inputoutput",
+      "inputoutput",
+      "inputoutput"
+    ],
+    "hit@1":true,
+    "hit@3":true,
+    "MRR@3":1.0
+  },
+  {
+    "method":"Семантичний",
+    "question_id":13,
+    "question":"Навіщо використовувати with під час відкриття файлу?",
+    "expected_doc_id":"inputoutput",
+    "found_doc_ids":[
+      "inputoutput",
+      "inputoutput",
+      "errors"
+    ],
+    "hit@1":true,
+    "hit@3":true,
+    "MRR@3":1.0
+  },
+  {
+    "method":"Семантичний",
+    "question_id":14,
+    "question":"Чим відрізняються json.dump() і json.dumps()?",
+    "expected_doc_id":"inputoutput",
+    "found_doc_ids":[
+      "inputoutput",
+      "inputoutput",
+      "inputoutput"
+    ],
+    "hit@1":true,
+    "hit@3":true,
+    "MRR@3":1.0
+  },
+  {
+    "method":"Семантичний",
+    "question_id":15,
+    "question":"Що відбувається, коли в блоці try виникає виняток відповідного типу?",
+    "expected_doc_id":"errors",
+    "found_doc_ids":[
+      "errors",
+      "errors",
+      "errors"
+    ],
+    "hit@1":true,
+    "hit@3":true,
+    "MRR@3":1.0
+  },
+  {
+    "method":"Семантичний",
+    "question_id":16,
+    "question":"Чи виконується finally, якщо під час виконання try виник виняток?",
+    "expected_doc_id":"errors",
+    "found_doc_ids":[
+      "errors",
+      "errors",
+      "errors"
+    ],
+    "hit@1":true,
+    "hit@3":true,
+    "MRR@3":1.0
+  },
+  {
+    "method":"Гібридний (RRF)",
+    "question_id":1,
+    "question":"Який оператор повертає остачу від ділення?",
+    "expected_doc_id":"introduction",
+    "found_doc_ids":[
+      "controlflow",
+      "controlflow",
+      "inputoutput"
+    ],
+    "hit@1":false,
+    "hit@3":false,
+    "MRR@3":0.0
+  },
+  {
+    "method":"Гібридний (RRF)",
+    "question_id":2,
+    "question":"Як отримати перші два символи рядка word?",
+    "expected_doc_id":"introduction",
+    "found_doc_ids":[
+      "introduction",
+      "introduction",
+      "introduction"
+    ],
+    "hit@1":true,
+    "hit@3":true,
+    "MRR@3":1.0
+  },
+  {
+    "method":"Гібридний (RRF)",
+    "question_id":3,
+    "question":"Чи можна змінити окремий символ рядка присвоєнням за індексом?",
+    "expected_doc_id":"introduction",
+    "found_doc_ids":[
+      "introduction",
+      "introduction",
+      "introduction"
+    ],
+    "hit@1":true,
+    "hit@3":true,
+    "MRR@3":1.0
+  },
+  {
+    "method":"Гібридний (RRF)",
+    "question_id":4,
+    "question":"Які значення утворює range(3)?",
+    "expected_doc_id":"controlflow",
+    "found_doc_ids":[
+      "controlflow",
+      "controlflow",
+      "controlflow"
+    ],
+    "hit@1":true,
+    "hit@3":true,
+    "MRR@3":1.0
+  },
+  {
+    "method":"Гібридний (RRF)",
+    "question_id":5,
+    "question":"Чим відрізняються break і continue?",
+    "expected_doc_id":"controlflow",
+    "found_doc_ids":[
+      "controlflow",
+      "errors",
+      "controlflow"
+    ],
+    "hit@1":true,
+    "hit@3":true,
+    "MRR@3":1.0
+  },
+  {
+    "method":"Гібридний (RRF)",
+    "question_id":6,
+    "question":"Коли обчислюються значення аргументів функції за замовчуванням?",
+    "expected_doc_id":"controlflow",
+    "found_doc_ids":[
+      "controlflow",
+      "controlflow",
+      "controlflow"
+    ],
+    "hit@1":true,
+    "hit@3":true,
+    "MRR@3":1.0
+  },
+  {
+    "method":"Гібридний (RRF)",
+    "question_id":7,
+    "question":"Які методи списку використовують для додавання й вилучення елемента зі стека?",
+    "expected_doc_id":"datastructures",
+    "found_doc_ids":[
+      "datastructures",
+      "datastructures",
+      "errors"
+    ],
+    "hit@1":true,
+    "hit@3":true,
+    "MRR@3":1.0
+  },
+  {
+    "method":"Гібридний (RRF)",
+    "question_id":8,
+    "question":"Як створити порожній словник?",
+    "expected_doc_id":"datastructures",
+    "found_doc_ids":[
+      "datastructures",
+      "datastructures",
+      "controlflow"
+    ],
+    "hit@1":true,
+    "hit@3":true,
+    "MRR@3":1.0
+  },
+  {
+    "method":"Гібридний (RRF)",
+    "question_id":9,
+    "question":"Як створити порожню множину?",
+    "expected_doc_id":"datastructures",
+    "found_doc_ids":[
+      "datastructures",
+      "datastructures",
+      "datastructures"
+    ],
+    "hit@1":true,
+    "hit@3":true,
+    "MRR@3":1.0
+  },
+  {
+    "method":"Гібридний (RRF)",
+    "question_id":10,
+    "question":"Що таке модуль у Python?",
+    "expected_doc_id":"modules",
+    "found_doc_ids":[
+      "modules",
+      "modules",
+      "modules"
+    ],
+    "hit@1":true,
+    "hit@3":true,
+    "MRR@3":1.0
+  },
+  {
+    "method":"Гібридний (RRF)",
+    "question_id":11,
+    "question":"Яке значення має __name__, коли модуль запускають як головну програму?",
+    "expected_doc_id":"modules",
+    "found_doc_ids":[
+      "modules",
+      "modules",
+      "modules"
+    ],
+    "hit@1":true,
+    "hit@3":true,
+    "MRR@3":1.0
+  },
+  {
+    "method":"Гібридний (RRF)",
+    "question_id":12,
+    "question":"Який метод читає весь вміст відкритого текстового файлу?",
+    "expected_doc_id":"inputoutput",
+    "found_doc_ids":[
+      "inputoutput",
+      "inputoutput",
+      "inputoutput"
+    ],
+    "hit@1":true,
+    "hit@3":true,
+    "MRR@3":1.0
+  },
+  {
+    "method":"Гібридний (RRF)",
+    "question_id":13,
+    "question":"Навіщо використовувати with під час відкриття файлу?",
+    "expected_doc_id":"inputoutput",
+    "found_doc_ids":[
+      "inputoutput",
+      "inputoutput",
+      "errors"
+    ],
+    "hit@1":true,
+    "hit@3":true,
+    "MRR@3":1.0
+  },
+  {
+    "method":"Гібридний (RRF)",
+    "question_id":14,
+    "question":"Чим відрізняються json.dump() і json.dumps()?",
+    "expected_doc_id":"inputoutput",
+    "found_doc_ids":[
+      "inputoutput",
+      "inputoutput",
+      "inputoutput"
+    ],
+    "hit@1":true,
+    "hit@3":true,
+    "MRR@3":1.0
+  },
+  {
+    "method":"Гібридний (RRF)",
+    "question_id":15,
+    "question":"Що відбувається, коли в блоці try виникає виняток відповідного типу?",
+    "expected_doc_id":"errors",
+    "found_doc_ids":[
+      "errors",
+      "errors",
+      "errors"
+    ],
+    "hit@1":true,
+    "hit@3":true,
+    "MRR@3":1.0
+  },
+  {
+    "method":"Гібридний (RRF)",
+    "question_id":16,
+    "question":"Чи виконується finally, якщо під час виконання try виник виняток?",
+    "expected_doc_id":"errors",
+    "found_doc_ids":[
+      "errors",
+      "errors",
+      "errors"
+    ],
+    "hit@1":true,
+    "hit@3":true,
+    "MRR@3":1.0
+  }
+]
